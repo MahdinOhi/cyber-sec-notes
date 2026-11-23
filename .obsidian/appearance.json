@@ -1,0 +1,10 @@
+{
+  "showRibbon": false,
+  "theme": "moonstone",
+  "accentColor": "#ff9500",
+  "interfaceFontFamily": "Courier Prime",
+  "textFontFamily": "Courier Prime",
+  "baseFontSizeAction": true,
+  "cssTheme": "Rose Pine",
+  "monospaceFontFamily": "Courier Prime"
+}
