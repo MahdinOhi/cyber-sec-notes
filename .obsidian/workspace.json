@@ -13,12 +13,28 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03-Network-Security/Security-Fundamentals/Zero-Trust-Architecture.md",
+                "file": "04-Cryptography/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Zero-Trust-Architecture"
+              "title": "README"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a94287e545b161a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "baa61918513a1975",
+            "type": "leaf",
+            "state": {
+              "type": "word-smith-export",
+              "state": {},
+              "icon": "file-output",
+              "title": "Export"
             }
           }
         ]
@@ -78,6 +94,16 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
+          },
+          {
+            "id": "37be0a28947d62e6",
+            "type": "leaf",
+            "state": {
+              "type": "word-smith-menu",
+              "state": {},
+              "icon": "word-smith-w",
+              "title": "Word-Smith"
+            }
           }
         ]
       }
@@ -99,7 +125,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "03-Network-Security/Security-Fundamentals/Zero-Trust-Architecture.md",
+                "file": "04-Cryptography/README.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,46 +210,47 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "b497011063c0dc4d",
+  "active": "ea8886a845362e7d",
   "lastOpenFiles": [
-    "03-Network-Security/Network-Defenses/IDS-False-Negatives.md",
-    "03-Network-Security/Wireless-Security/Wireless-MITM.md",
-    "03-Network-Security/FINAL_PROJECT_REPORT.md",
-    "03-Network-Security/Wireless-Security/OWE.md",
-    "03-Network-Security/Wireless-Security/Enterprise-Wi-Fi-Authentication.md",
-    "03-Network-Security/Wireless-Security/Protected-Management-Frames.md",
-    "03-Network-Security/Wireless-Security/RADIUS.md",
-    "03-Network-Security/Network-Defenses/Certificate-Based-Authentication.md",
-    "03-Network-Security/Network-Defenses/Secure-Routing.md",
-    "03-Network-Security/Wireless-Security/IEEE-802.1X.md",
-    "03-Network-Security/Wireless-Security/EAP.md",
-    "03-Network-Security/Network-Defenses/SNMPv3.md",
-    "03-Network-Security/Network-Defenses/Secure-Email-Transport.md",
-    "03-Network-Security/Network-Defenses/DNS-over-TLS.md",
-    "03-Network-Security/Network-Defenses/DNS-over-HTTPS.md",
-    "03-Network-Security/TASK_TRACKER.md",
-    "03-Network-Security/Network-Defenses/DNS-Monitoring.md",
-    "03-Network-Security/Network-Defenses/Detection-Rules.md",
-    "03-Network-Security/Network-Attacks/Password-Sniffing.md",
-    "03-Network-Security/Network-Attacks/Active-Reconnaissance.md",
-    "03-Network-Security/Network-Attacks/Brute-Force-Attacks.md",
-    "03-Network-Security/Network-Attacks/Intrusion-Detection-Evasion-Fundamentals.md",
-    "03-Network-Security/Network-Defenses/Secure-DNS.md",
-    "03-Network-Security/Wireless-Security/WPA3-Enterprise.md",
-    "03-Network-Security/Network-Attacks/Fragmentation-Based-Attacks.md",
-    "03-Network-Security/Wireless-Security/WPA3-Personal.md",
-    "03-Network-Security/Practical-Labs/Network-Defense-Architecture",
-    "03-Network-Security/Practical-Labs/Firewall-Configuration",
-    "03-Network-Security/Practical-Labs/Network-Reconnaissance",
-    "03-Network-Security/Practical-Labs/Python-Network-Security",
-    "03-Network-Security/Practical-Labs/Network-Monitoring",
-    "03-Network-Security/Practical-Labs/Network-Attacks",
-    "03-Network-Security/Practical-Labs/IDS-IPS",
-    "03-Network-Security/Practical-Labs/Wireless-Security",
-    "03-Network-Security/Practical-Labs/Packet-Analysis",
-    "Resources/security.pdf"
+    "04-Cryptography/PROGRESS.md",
+    "02-System-Security/LEARNING-PLAN.md",
+    "CyberSec 24-11-2026 02-14.pdf",
+    "01-Networking-Fundamentals/LEARNING-PLAN.md",
+    "01-Networking-Fundamentals/PROGRESS.md",
+    "01-Networking-Fundamentals/README.md",
+    "CyberSec 24-11-2026 02-11.pdf",
+    "Word-Smith/ws-structure.md",
+    "Word-Smith/ws-settings.md",
+    "Word-Smith",
+    "17-Templates/Vulnerability-Note.md",
+    "17-Templates/Troubleshooting.md",
+    "17-Templates/Protocol-Note.md",
+    "17-Templates/Case-Study.md",
+    "17-Templates/Attack-Technique.md",
+    "17-Templates/Algorithm-Note.md",
+    "03-Network-Security/Security-Fundamentals/Zero-Trust-Architecture.md",
+    "16-Reconnaissance",
+    "04-Cryptography/Cryptography-Fundamentals/Cryptographic-Standards-and-Recommendations.md",
+    "04-Cryptography/Cryptography-Fundamentals/Computational-Complexity-in-Cryptography.md",
+    "04-Cryptography/Cryptography-Fundamentals/Birthday-Bound.md",
+    "04-Cryptography/Cryptography-Fundamentals/Cryptographic-Security-Levels.md",
+    "04-Cryptography/Cryptography-Fundamentals/Secure-Random-Number-Generation.md",
+    "04-Cryptography/Cryptography-Fundamentals/Randomness-and-Entropy.md",
+    "04-Cryptography/Practical-Implementations/Testing-and-Validation/Interoperability-Tests.md",
+    "04-Cryptography/Practical-Implementations/Testing-and-Validation/Randomness-Checks.md",
+    "04-Cryptography/Practical-Implementations/Testing-and-Validation/Boundary-Tests.md",
+    "04-Cryptography/Cryptography-Fundamentals/Ciphertext-Only-Attacks.md",
+    "04-Cryptography/Cryptography-Fundamentals/Known-Plaintext-Attacks.md",
+    "04-Cryptography/Practical-Implementations/Testing-and-Validation/Invalid-Key-and-Ciphertext-Tests.md",
+    "04-Cryptography/Practical-Implementations/Testing-and-Validation",
+    "server.cer",
+    "04-Cryptography/Practical-Implementations/Cryptanalysis-Labs",
+    "04-Cryptography/Practical-Implementations/Protocol-Implementation",
+    "04-Cryptography/Practical-Implementations/OpenSSL",
+    "04-Cryptography/Practical-Implementations/File-Encryption"
   ]
 }

@@ -32,6 +32,15 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Labs use 22 required H2 sections in exact order, an isolated `192.168.56.0/24` lab, and a detection plus mitigation exercise in every attack lab.
 - Two of 14 writing agents stalled with 6 files each missing. They were not re-run; the 12 missing files were reassigned to already-completed agents. See TASK_TRACKER.md.
 
+### Cryptography series structure
+
+- `04-Cryptography/` is a mathematics-first seven-module series for a Computer Science undergraduate. Directories: `Cryptography-Fundamentals/` (58), `Symmetric-Cryptography/` (56), `Asymmetric-Cryptography/` (63), `Hashing-and-MAC/` (49), `Cryptographic-Protocols/` (52), `Cryptographic-Attacks/` (61), `Practical-Implementations/` (101 across 8 subdirectories). All directories pre-existed.
+- Roadmap `04-Cryptography/LEARNING-PLAN.md`; status `04-Cryptography/PROGRESS.md`; index `04-Cryptography/README.md`.
+- Total 440 notes (438 planned plus two comparison notes added during Module 2 writing).
+- Depth contract: five levels; LaTeX equations with defined variables; worked numerical examples; official test vectors where available; educational implementations clearly separated from production library use.
+- Standards status verified in Nov 2026: ML-KEM = FIPS 203, ML-DSA = FIPS 204, SLH-DSA = FIPS 205 (all final Aug 2024). RFC 9846 (July 2026) is the current TLS 1.3 specification and obsoletes RFC 8446. RFC 9954 (hybrid key exchange in TLS 1.3) is Informational, not standards-track.
+- Several writers executed Python code against `cryptography` 50.0.0 and verified official vectors (FIPS 197, RFC 4231, 4493, 5869, 7748, 8032, 8439, 9106); these results are recorded in their completion reports.
+
 ### System Security series structure
 
 - `02-System-Security/` is a seven-module theory series plus one practical lab module, written for a Computer Science undergraduate.
@@ -80,6 +89,7 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-23: Dedicated [[TLS]] (~6900 words) and [[DTLS]] (~3900 words) notes added to `Protocols/` after the root AGENTS.md was updated to require super-detailed, longer, to-the-point explanations with intermediate-to-advanced deep dives. Standards verified directly from RFC 8446, 9147, 9325, and 6347. `[[TLS]]` links restored in eight existing notes; `[[DTLS]]` links added where datagram security is discussed. LEARNING-PLAN.md, README.md, and PROGRESS.md updated to 136 notes. Full revalidation: 136/136 clean.
 - 2026-11-23: `02-System-Security/` series completed: 239 notes across 7 theory modules and 9 lab categories (46 labs), roughly 491,000 words total. LEARNING-PLAN.md, PROGRESS.md, and README.md written. Structural validation 239/239 clean: frontmatter, callouts, references with access dates, language-tagged code fences, resolving Obsidian links, no duplicate note names, and all 20 required lab sections in order. PROGRESS.md shows 239/239 completed.
 - 2026-11-24: `03-Network-Security/` series completed after a mid-task status check. 308 notes, 9 lab categories, roughly 596,000 words, 291 Mermaid diagrams. Structural validation 308/308 clean; all 61 labs have the 22 required sections in order; PROGRESS.md shows 308/308. TASK_TRACKER.md records all 14 writing tasks, the two stalled agents, their reassigned tails, and validation evidence.
+- 2026-11-24/25: `04-Cryptography/` series completed. 440 notes across seven modules and eight implementation/lab categories. Structural validation 440/440 clean. All 248 Mermaid diagrams render successfully with mermaid-cli 12.2.0. PROGRESS.md shows 440/440. Multiple writers executed Python code and verified official vectors; several verification results are recorded in root LOG.md.
 
 ---
 
@@ -92,3 +102,5 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Module 3 Secure Configuration notes are dense rather than long (roughly 1,274-1,964 words each). They prioritise real configuration files and before/after examples over prose length; consider deepening the shortest notes if more narrative depth is wanted.
 - Module 4 examples use clearly fictional hostnames, KB numbers, CVEs and versions. Three reference URLs return HTTP 403 to automated clients (Red Hat docs, UEFI specifications); verify them in a browser if they matter.
 - Module 5 EPSS API examples use the documented legacy FIRST endpoint; confirm against FIRST's current data page before building automation.
+- RFC 9846 (July 2026) obsoletes RFC 8446 as the TLS 1.3 specification. The Cryptography domain was updated, but earlier networking and network-security notes still cite RFC 8446 as current. Those domains were out of scope for this task; reconcile them in a future maintenance pass.
+- Module 5 protocol notes have word counts 1,321–2,567, well below the 2,500–4,500 target. Content was complete but concise; the writer flagged this as an unresolved deviation from the depth contract.

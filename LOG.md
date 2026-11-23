@@ -4,6 +4,27 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-24/25 — Cryptography learning series completed
+
+- **Action:** Built the complete Cryptography textbook series inside `04-Cryptography/` for a Computer Science undergraduate, with mathematical foundations first and advanced cryptographic engineering last.
+- **Files created:** 440 substantive notes (438 planned plus two comparison notes added during writing) plus `LEARNING-PLAN.md`, `PROGRESS.md`, and `README.md`.
+  - `Cryptography-Fundamentals/` — 58 notes: 35 concepts and 23 mathematics topics.
+  - `Symmetric-Cryptography/` — 56 notes: classical ciphers, DES/3DES, AES internals, ChaCha20, modes, AEAD, and library implementations.
+  - `Asymmetric-Cryptography/` — 63 notes: RSA, Diffie-Hellman, ECC, signatures, and NIST post-quantum standards.
+  - `Hashing-and-MAC/` — 49 notes: hash constructions and algorithms, MACs, password hashing, and KDFs.
+  - `Cryptographic-Protocols/` — 52 notes: protocol design, TLS 1.3 at message level, and other security protocols.
+  - `Cryptographic-Attacks/` — 61 notes: classical, statistical, implementation, protocol, and advanced cryptanalysis.
+  - `Practical-Implementations/` — 101 notes/labs across Python, C, OpenSSL, Key-Management, File-Encryption, Protocol-Implementation, Cryptanalysis-Labs, and Testing-and-Validation.
+- **Files updated:** root `MEMORY.md` with series structure, standards findings, and remaining issues; `LEARNING-PLAN.md` and `README.md` with the revised note count and RFC 9846.
+- **Research performed:** Primary sources included NIST FIPS 197/180-4/202/186-5/203/204/205, NIST SP 800-38A/C/D/E, 800-56B, 800-63B, 800-107, 800-22, RFCs 2104, 3748, 4086, 4231, 4493, 5116, 5280, 5869, 6070, 7748, 8017, 8032, 8439, 8446, 8447, 9106, 9325, 9580, 9700, 9846, 9954, and official Python `cryptography`, `argon2-cffi`, OpenSSL, and IACR/Crossref records. A standards update was verified directly with RFC Editor: RFC 9846 (July 2026) obsoletes RFC 8446 as the TLS 1.3 specification; RFC 9954 hybrid key exchange is Informational.
+- **Code and mathematical validation:** Multiple writers executed Python against `cryptography` 50.0.0 and verified official vectors including FIPS 197 AES-128/192/256, RFC 4231 HMAC, RFC 4493 CMAC, RFC 5869 HKDF, RFC 6070 PBKDF2, RFC 7748 X25519, RFC 8032 Ed25519, RFC 8439 ChaCha20-Poly1305, RFC 9106 Argon2id, and NIST GCM cases. Toy RSA, ECC point arithmetic, ECDSA values, and AES round traces were independently recomputed. Four academic references lacking URLs were corrected with DOIs resolved through Crossref.
+- **Validation results:** 440/440 notes pass structural validation: frontmatter, key-idea callouts, References with access dates, language-tagged code fences, no highlighting or bold, resolving internal links, LaTeX presence, and the 20-section lab structure where applicable. All 248 Mermaid diagrams rendered successfully with mermaid-cli 12.2.0 (248/248, 0 failures).
+- **Problems found and fixed:** a PowerShell helper name collided with `Get-History` while generating PROGRESS.md (corrected); validator regex and lab-classification bugs (corrected); 30 files with bare code fences or bogus wiki links (mechanically corrected); four references without URLs (DOIs added); RFC 8446 current-spec claims corrected to RFC 9846 across 35 TLS notes.
+- **Known issues:** no C code or OpenSSL CLI commands were executed (no toolchain available); most lab scripts were not run end to end; Mermaid diagrams were structurally checked before rendering; several notes are below the aspirational word-count target. Earlier networking and network-security notes still cite RFC 8446 as current and need a future maintenance pass.
+- **Remaining work:** spot-check version-sensitive CLI syntax and any dead reference URLs in a browser; reconcile RFC 9846 in the earlier networking and network-security domains.
+
+---
+
 ## 2026-11-24 — Network Security learning series completed (with agent status check)
 
 - **Action:** Built the complete Network Security textbook series in `03-Network-Security/`, then performed a mid-task orchestration status check, recovered two stalled tasks, and finished validation.
