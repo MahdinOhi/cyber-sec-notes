@@ -4,6 +4,28 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-23 — System Security learning series completed
+
+- **Action:** Built the complete System Security textbook series inside `02-System-Security/` for a Computer Science undergraduate with basic programming knowledge.
+- **Files created:** 239 substantive Markdown notes, roughly 491,000 words total:
+  - Module 1 `System-Security-Fundamentals/` — 27 notes on the hardware/firmware/OS/application/user stack, six security objectives, principles, risk terminology, threat modeling, trust boundaries, controls, policies, architecture, lifecycle, and assessment.
+  - Module 2 `System-Hardening/` — 25 notes covering a repeatable hardening methodology, Linux and Windows commands and services, permissions, firewall, SSH, logging, boot security, disk encryption, backups, CIS benchmarks, and automation.
+  - Module 3 `Secure-Configuration/` — 27 notes with real `sshd_config`, sudoers, PAM, sysctl, nftables/ufw, Windows Local Security Policy/Registry/Defender Firewall, nginx, Apache, and PostgreSQL examples, each with insecure and secure variants.
+  - Module 4 `Patch-Management/` — 26 notes covering the full patch lifecycle, APT/DNF/RPM/dpkg/PowerShell commands, emergency patching, EOL systems, compliance, a sample patch inventory, and a sample patch status report.
+  - Module 5 `Vulnerability-Management/` — 25 notes covering lifecycle, scanning modes, validation, CVE/CVSS/CWE/CPE/EPSS/KEV, risk-based prioritisation, remediation, acceptance, a sample assessment report, and automation.
+  - Module 6 `Endpoint-Security/` — 30 notes covering endpoint architecture, antivirus and anti-malware, EDR/XDR, HIDS, host firewalls, application and device control, four detection methods, ransomware and rootkit defence, Windows Defender, Sysmon, and incident response.
+  - Module 7 `Application-Security/` — 33 notes covering secure SDLC, requirements, design, threat modeling, secure coding, SAST/DAST/SCA/IAST, dependency and secret scanning, input/output handling, and the major vulnerability classes with vulnerable and corrected code.
+  - Module 8 `Practical-Labs/` — 46 labs in 9 categories (Linux Hardening 9, Windows Hardening 8, Secure Configuration 2, Patch Management 5, Vulnerability Assessment 7, Endpoint Security 2, Application Security 6, Security Auditing 2, Automation 5). Each lab has all 20 required sections.
+  - `02-System-Security/LEARNING-PLAN.md`, `PROGRESS.md`, and `README.md`.
+- **Files updated:** root `MEMORY.md` with the new series structure, de-duplication decisions, and caveats. Root `LOG.md` initialized earlier in the session; this entry appended.
+- **Research performed:** Primary sources used throughout: NIST SP 800-12r1, 800-30r1, 800-37r2, 800-53r5, 800-61r2, 800-63B/63-4, 800-83r1, 800-115, 800-160, 800-207 and CSF 2.0; CIS Benchmarks and CIS Controls v8; Microsoft Learn (Defender, Sysmon, WUfB, PowerShell, BitLocker, WDAC); OWASP Top 10, ASVS, WSTG, API Top 10 and Cheat Sheets; MITRE ATT&CK/CVE/CVSS/CWE; FIRST EPSS; CISA KEV; ITU/IETF RFCs; Ubuntu, RHEL, nginx, Apache, PostgreSQL, Nmap, Trivy, Lynis, and OSV official documentation. Writers fetched and verified key version-sensitive pages, replaced dead links, and corrected broken citations before delivery.
+- **Validation results:** Automated structural validation: 239/239 notes pass frontmatter fields (including type and status), key-idea callout, `## References` with access dates, balanced language-tagged code fences, no highlighting, minimal bold, and resolving Obsidian links. All 239 note names are unique; no empty files. All 46 labs have the 20 required H2 sections in the exact order. Plan, README, and PROGRESS link checks pass (the four cross-domain targets exist in the networking vault). `PROGRESS.md` shows 239/239 completed.
+- **Problems found and fixed:** Several `[[...]]` links to empty domain directories or non-existent notes were converted to accurate links or plain path text by writers before delivery; a validator false positive on Bash `[[ ]]` syntax and inline code was corrected in the validation script; one over-bold note was corrected by its writer.
+- **Known issues:** No command was executed live and no output was captured; all command output is illustrative. Module 3 notes are dense rather than long. Three reference URLs return HTTP 403 to automated clients. The EPSS API example uses a documented legacy endpoint. All 187 Mermaid diagrams were extracted and rendered successfully with mermaid-cli 12.2.0 (187/187).
+- **Remaining work:** Spot-check version-sensitive commands on your own lab images; verify the three bot-blocked reference URLs in a browser; confirm the current FIRST EPSS API endpoint before building automation.
+
+---
+
 ## 2026-11-23 — Dedicated TLS and DTLS notes added
 
 - **Action:** Wrote two dedicated security-protocol notes and integrated them into the Networking Fundamentals series. This followed updates to root `AGENTS.md` requiring super-detailed, longer but to-the-point, beginner-friendly explanations with intermediate-to-advanced technical deep dives.

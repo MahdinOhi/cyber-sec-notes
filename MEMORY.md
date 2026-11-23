@@ -22,6 +22,16 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 
 ## Architecture Decisions
 
+### System Security series structure
+
+- `02-System-Security/` is a seven-module theory series plus one practical lab module, written for a Computer Science undergraduate.
+- Module directories: `System-Security-Fundamentals/` (27), `System-Hardening/` (25), `Secure-Configuration/` (27), `Patch-Management/` (26), `Vulnerability-Management/` (25), `Endpoint-Security/` (30), `Application-Security/` (33), and `Practical-Labs/` (46 labs in 9 categories). All directories pre-existed; none were created for this work.
+- Roadmap: `02-System-Security/LEARNING-PLAN.md`; status: `02-System-Security/PROGRESS.md`; index: `02-System-Security/README.md`.
+- Order is fixed: Fundamentals → Hardening + Secure Configuration → Patch + Vulnerability Management → Endpoint + Application Security → Labs. Labs come last.
+- Extension of the networking-series conventions: every note has `type` and `status` frontmatter fields, a key-idea callout, references with title/organisation/URL/date/access date, and all five depth levels where applicable. Every lab has 20 required sections in exact order.
+- Cross-domain links into other (empty) domains are deliberately plain path text, not `[[...]]` links. Links to existing networking notes are allowed and used.
+- De-duplication decisions: general threat modeling in Module 1 vs application threat modeling in Module 7; LUKS/disk encryption concepts in Module 2 vs endpoint deployment in Module 6; TLS handshake stays in `01-Networking-Fundamentals/Protocols/TLS.md` and is not repeated in Module 3; scanning tool concepts in Module 5 vs procedures in Module 8.
+
 ### Networking series structure
 
 - The `01-Networking-Fundamentals/` domain is built as a six-module, beginner-to-advanced textbook series.
@@ -58,11 +68,16 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-23: LEARNING-PLAN.md, PROGRESS.md, and README.md for the networking domain completed. All 134 note files assigned to parallel writers. Root MEMORY.md and LOG.md initialized.
 - 2026-11-23: All 134 original notes written and validated. Structural validation: 134/134 pass frontmatter, callout, references, code-fence, word-count, and internal-link checks. All lab files have their eight required sections; all exercise files have separate Questions and Solutions. Cross-domain-directory and malformed `[[RFC 2132]]` links were converted to plain text or accurate domain references. Two dead reference URLs (an unrelated ISO page and a 404 Cisco article) were replaced with the verified ITU-T X.200 page and Cisco's documentation index.
 - 2026-11-23: Dedicated [[TLS]] (~6900 words) and [[DTLS]] (~3900 words) notes added to `Protocols/` after the root AGENTS.md was updated to require super-detailed, longer, to-the-point explanations with intermediate-to-advanced deep dives. Standards verified directly from RFC 8446, 9147, 9325, and 6347. `[[TLS]]` links restored in eight existing notes; `[[DTLS]]` links added where datagram security is discussed. LEARNING-PLAN.md, README.md, and PROGRESS.md updated to 136 notes. Full revalidation: 136/136 clean.
+- 2026-11-23: `02-System-Security/` series completed: 239 notes across 7 theory modules and 9 lab categories (46 labs), roughly 491,000 words total. LEARNING-PLAN.md, PROGRESS.md, and README.md written. Structural validation 239/239 clean: frontmatter, callouts, references with access dates, language-tagged code fences, resolving Obsidian links, no duplicate note names, and all 20 required lab sections in order. PROGRESS.md shows 239/239 completed.
 
 ---
 
 ## Known Issues
 
-- Mermaid diagrams were checked by inspection and, for the routing module, rendered with mermaid-cli. They were not opened in a live Obsidian instance.
+- Mermaid diagrams: networking routing module (12 diagrams) and all 187 System Security diagrams rendered successfully with mermaid-cli 12.2.0. None were opened in a live Obsidian instance.
 - Vendor CLI examples (Cisco IOS, nginx, Squid, OpenSSL, gnutls-cli, Windows) are illustrative and were not executed on live hardware or in Packet Tracer. "Show" output formatting can vary by version.
 - TLS and DTLS notes cite current standards as of November 2026. Post-quantum hybrid key exchange and Encrypted Client Hello were deliberately described as evolving areas rather than fixed recommendations. Recheck the IANA TLS registry and IETF TLS working group before updating those sections.
+- System Security notes contain no live command output: all examples are illustrative and labelled as such. Assume Ubuntu 24.04, RHEL/Rocky 9, Windows 11 23H2 / Server 2022, Python 3.11+, PostgreSQL 16. Verify version-sensitive syntax before using any snippet outside a lab.
+- Module 3 Secure Configuration notes are dense rather than long (roughly 1,274-1,964 words each). They prioritise real configuration files and before/after examples over prose length; consider deepening the shortest notes if more narrative depth is wanted.
+- Module 4 examples use clearly fictional hostnames, KB numbers, CVEs and versions. Three reference URLs return HTTP 403 to automated clients (Red Hat docs, UEFI specifications); verify them in a browser if they matter.
+- Module 5 EPSS API examples use the documented legacy FIRST endpoint; confirm against FIRST's current data page before building automation.

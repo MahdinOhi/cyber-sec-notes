@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "99710ed691c382a3",
+        "id": "27c823a7ca2fed87",
         "type": "tabs",
         "children": [
           {
-            "id": "199f83780ddce733",
+            "id": "b497011063c0dc4d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Networking-Fundamentals/Practical-Labs/Wireshark/Analyzing-ARP.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Analyzing-ARP"
+              "title": "New tab"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01-Networking-Fundamentals/Practical-Labs/Wireshark/Analyzing-ARP.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,33 +182,42 @@
       "bases:Create new base": false
     }
   },
-  "active": "199f83780ddce733",
+  "active": "b497011063c0dc4d",
   "lastOpenFiles": [
-    "01-Networking-Fundamentals/Protocols/DTLS.md",
-    "01-Networking-Fundamentals/LEARNING-PLAN.md",
-    "01-Networking-Fundamentals/Protocols/TLS.md",
-    "01-Networking-Fundamentals/README.md",
-    "01-Networking-Fundamentals/PROGRESS.md",
-    "AGENTS.md",
-    "LOG.md",
-    "MEMORY.md",
-    "README.md",
-    "01-Networking-Fundamentals/Network-Basics/Introduction-to-Computer-Networking.md",
-    "01-Networking-Fundamentals/Network-Basics/Gateway.md",
-    "01-Networking-Fundamentals/Network-Basics/Full-Duplex-Half-Duplex-and-Simplex.md",
-    "01-Networking-Fundamentals/Addressing-and-Routing/NAT.md",
-    "01-Networking-Fundamentals/Addressing-and-Routing/IPv6-Address-Types.md",
-    "01-Networking-Fundamentals/Addressing-and-Routing/IPv4-Address-Classes.md",
-    "01-Networking-Fundamentals/Addressing-and-Routing/Dynamic-Routing.md",
-    "01-Networking-Fundamentals/Addressing-and-Routing/IPv4-Addressing.md",
-    "01-Networking-Fundamentals/Network-Services/DHCP-Services.md",
-    "01-Networking-Fundamentals/Practical-Labs/Network-Exercises/OSI-Model-Identification.md",
-    "01-Networking-Fundamentals/Practical-Labs/Network-Exercises/IP-Address-Classification.md",
-    "01-Networking-Fundamentals/Practical-Labs/Network-Exercises/CIDR-Calculation.md",
-    "01-Networking-Fundamentals/Protocols/HTTPS.md",
-    "01-Networking-Fundamentals/Protocols/DHCP.md",
-    "01-Networking-Fundamentals/Network-Models/Application-Layer.md",
-    "01-Networking-Fundamentals/Network-Models/OSI-Model.md",
-    "01-Networking-Fundamentals/Network-Models/OSI-vs-TCP-IP.md"
+    "Resources/cyber-security-roadmap.pdf",
+    "02-System-Security/System-Hardening/BIOS-and-UEFI-Security.md",
+    "Resources/ComputerSecurity-TheFoundations.pdf",
+    "Resources",
+    "New folder",
+    "02-System-Security/System-Hardening/Backup-Security.md",
+    "02-System-Security/Patch-Management/Patch-Verification.md",
+    "02-System-Security/Patch-Management/End-of-Life-Systems.md",
+    "02-System-Security/Patch-Management/Automated-Patch-Management.md",
+    "02-System-Security/Application-Security/Command-Injection-Fundamentals.md",
+    "02-System-Security/Application-Security/Code-Review.md",
+    "02-System-Security/Application-Security/Authorization-Security.md",
+    "02-System-Security/Application-Security/Authentication-Security.md",
+    "02-System-Security/Application-Security/Application-Security-Testing.md",
+    "02-System-Security/Application-Security/API-Security-Fundamentals.md",
+    "01-Networking-Fundamentals/Practical-Labs/Wireshark/Analyzing-ARP.md",
+    "02-System-Security/Vulnerability-Management/Vulnerability-Management-Automation.md",
+    "02-System-Security/Vulnerability-Management/Continuous-Vulnerability-Monitoring.md",
+    "02-System-Security/System-Security-Fundamentals/Security-Assessment-Fundamentals.md",
+    "02-System-Security/Patch-Management/Patch-Management-Automation.md",
+    "02-System-Security/Vulnerability-Management/Vulnerability-Reporting.md",
+    "02-System-Security/System-Hardening/System-Hardening-Automation.md",
+    "02-System-Security/System-Security-Fundamentals/Security-Lifecycle.md",
+    "02-System-Security/Vulnerability-Management/Vulnerability-Acceptance.md",
+    "02-System-Security/Endpoint-Security/Host-Logging.md",
+    "02-System-Security/Patch-Management/Unsupported-Software.md",
+    "02-System-Security/System-Security-Fundamentals/System-Security-Architecture.md",
+    "02-System-Security/System-Hardening/CIS-Benchmarks.md",
+    "02-System-Security/Vulnerability-Management/Vulnerability-Mitigation.md",
+    "02-System-Security/Practical-Labs/Windows-Hardening",
+    "02-System-Security/Practical-Labs/Vulnerability-Assessment",
+    "02-System-Security/Practical-Labs/Patch-Management",
+    "02-System-Security/Practical-Labs/Linux-Hardening",
+    "02-System-Security/Practical-Labs/Secure-Configuration",
+    "02-System-Security/Practical-Labs/Automation"
   ]
 }
