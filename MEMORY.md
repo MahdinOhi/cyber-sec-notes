@@ -22,6 +22,16 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 
 ## Architecture Decisions
 
+### Network Security series structure
+
+- `03-Network-Security/` is a four-module theory series plus a practical lab module, written for a Computer Science undergraduate with basic networking and programming.
+- Module directories: `Security-Fundamentals/` (25), `Network-Attacks/` (75), `Network-Defenses/` (83), `Wireless-Security/` (64), `Practical-Labs/` (61 labs in 9 categories). All directories pre-existed; none were created for this work.
+- Roadmap: `03-Network-Security/LEARNING-PLAN.md`; status: `03-Network-Security/PROGRESS.md`; index: `03-Network-Security/README.md`; agent ledger: `03-Network-Security/TASK_TRACKER.md`.
+- Topic count: 308 notes, roughly 596,000 words, 291 Mermaid diagrams, ~1,265 non-Mermaid code blocks.
+- Duplicate topics were resolved by documenting once: SYN/UDP/ICMP flood and reflection attacks have one note each shared by the network-level and DoS sections; "IP Address Spoofing" links to `IP-Spoofing.md`; Module 1 holds concept notes while Module 3 holds implementation notes.
+- Labs use 22 required H2 sections in exact order, an isolated `192.168.56.0/24` lab, and a detection plus mitigation exercise in every attack lab.
+- Two of 14 writing agents stalled with 6 files each missing. They were not re-run; the 12 missing files were reassigned to already-completed agents. See TASK_TRACKER.md.
+
 ### System Security series structure
 
 - `02-System-Security/` is a seven-module theory series plus one practical lab module, written for a Computer Science undergraduate.
@@ -69,12 +79,13 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-23: All 134 original notes written and validated. Structural validation: 134/134 pass frontmatter, callout, references, code-fence, word-count, and internal-link checks. All lab files have their eight required sections; all exercise files have separate Questions and Solutions. Cross-domain-directory and malformed `[[RFC 2132]]` links were converted to plain text or accurate domain references. Two dead reference URLs (an unrelated ISO page and a 404 Cisco article) were replaced with the verified ITU-T X.200 page and Cisco's documentation index.
 - 2026-11-23: Dedicated [[TLS]] (~6900 words) and [[DTLS]] (~3900 words) notes added to `Protocols/` after the root AGENTS.md was updated to require super-detailed, longer, to-the-point explanations with intermediate-to-advanced deep dives. Standards verified directly from RFC 8446, 9147, 9325, and 6347. `[[TLS]]` links restored in eight existing notes; `[[DTLS]]` links added where datagram security is discussed. LEARNING-PLAN.md, README.md, and PROGRESS.md updated to 136 notes. Full revalidation: 136/136 clean.
 - 2026-11-23: `02-System-Security/` series completed: 239 notes across 7 theory modules and 9 lab categories (46 labs), roughly 491,000 words total. LEARNING-PLAN.md, PROGRESS.md, and README.md written. Structural validation 239/239 clean: frontmatter, callouts, references with access dates, language-tagged code fences, resolving Obsidian links, no duplicate note names, and all 20 required lab sections in order. PROGRESS.md shows 239/239 completed.
+- 2026-11-24: `03-Network-Security/` series completed after a mid-task status check. 308 notes, 9 lab categories, roughly 596,000 words, 291 Mermaid diagrams. Structural validation 308/308 clean; all 61 labs have the 22 required sections in order; PROGRESS.md shows 308/308. TASK_TRACKER.md records all 14 writing tasks, the two stalled agents, their reassigned tails, and validation evidence.
 
 ---
 
 ## Known Issues
 
-- Mermaid diagrams: networking routing module (12 diagrams) and all 187 System Security diagrams rendered successfully with mermaid-cli 12.2.0. None were opened in a live Obsidian instance.
+- Mermaid diagrams: networking routing module (12), all 187 System Security diagrams, and all 291 Network Security diagrams rendered successfully with mermaid-cli 12.2.0. None were opened in a live Obsidian instance. Eighteen Network Security diagrams initially failed because of semicolons in diagram text, a three-participant `Note over`, and a `Note over` inside a flowchart; issues were recorded in `FINAL_PROJECT_REPORT.md` section 5 before being corrected.
 - Vendor CLI examples (Cisco IOS, nginx, Squid, OpenSSL, gnutls-cli, Windows) are illustrative and were not executed on live hardware or in Packet Tracer. "Show" output formatting can vary by version.
 - TLS and DTLS notes cite current standards as of November 2026. Post-quantum hybrid key exchange and Encrypted Client Hello were deliberately described as evolving areas rather than fixed recommendations. Recheck the IANA TLS registry and IETF TLS working group before updating those sections.
 - System Security notes contain no live command output: all examples are illustrative and labelled as such. Assume Ubuntu 24.04, RHEL/Rocky 9, Windows 11 23H2 / Server 2022, Python 3.11+, PostgreSQL 16. Verify version-sensitive syntax before using any snippet outside a lab.
