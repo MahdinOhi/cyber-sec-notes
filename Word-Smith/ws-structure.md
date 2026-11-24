@@ -708,449 +708,449 @@ notes outside them.
 - [x] 03-Network-Security/Wireless-Security/WPA.md
 - [x] 03-Network-Security/Wireless-Security/wpa_supplicant.md
 - [x] 03-Network-Security/Wireless-Security/WPS-Weaknesses.md
-- [x] 04-Cryptography/LEARNING-PLAN.md
+- [ ] 04-Cryptography/LEARNING-PLAN.md
 - [ ] 04-Cryptography/PROGRESS.md
 - [ ] 04-Cryptography/README.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Authenticated-Key-Exchange.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Certificate-Authorities.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Curve25519.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Curve-Parameters.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Diffie-Hellman-Key-Exchange.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Digital-Signature-Fundamentals.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Digital-Signatures.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Discrete-Logarithm-Problem.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/DSA.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/ECC-Security-Considerations.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/ECDLP.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/ECDSA.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Ed25519.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/EdDSA.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/ElGamal-Encryption.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/ElGamal-Signatures.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Elliptic-Curve-Diffie-Hellman.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Elliptic-Curve-Mathematics.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Elliptic-Curves-over-Finite-Fields.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Ephemeral-Diffie-Hellman.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Finite-Field-Diffie-Hellman.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Forward-Secrecy-DH.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Hybrid-Post-Quantum-Key-Exchange.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Introduction-to-ECC.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Introduction-to-Public-Key-Cryptography.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Introduction-to-RSA.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Key-Agreement.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Key-Encapsulation.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Key-Exchange.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Key-Formats.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Key-Pairs.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Lattice-Based-Cryptography.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Man-in-the-Middle-DH.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Mathematical-Foundations-Public-Key.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/ML-DSA.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/ML-KEM.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/NIST-Curves.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/PEM-and-DER.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/PKCS-Standards.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Point-Addition.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Point-Doubling.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Post-Quantum-Cryptography.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Public-and-Private-Keys.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Public-Key-Certificates.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Public-Key-Encryption.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Public-Key-Infrastructure.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Quantum-Computing-and-Cryptography.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Attacks.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Decryption.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Digital-Signatures.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Encryption.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Implementation-Mistakes.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Key-Generation.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Mathematical-Foundations.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Modular-Exponentiation.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-OAEP.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Padding.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-PSS.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/RSA-Security.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Scalar-Multiplication.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/SLH-DSA.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/Trapdoor-One-Way-Functions.md
-- [x] 04-Cryptography/Asymmetric-Cryptography/X25519.md
-- [x] 04-Cryptography/Cryptographic-Attacks/BEAST.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Birthday-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Bleichenbacher-Attack.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Brute-Force-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Cache-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Certificate-Validation-Failures.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Chosen-Ciphertext-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Chosen-Ciphertext-Vulnerabilities.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Chosen-Plaintext-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Chosen-Prefix-Collision-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Collision-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Common-Modulus-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/CRIME-and-BREACH.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Cross-Protocol-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Dictionary-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Differential-Cryptanalysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Differential-Fault-Analysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Downgrade-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Electromagnetic-Analysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Fault-Injection.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Frequency-Analysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Grover-Algorithm.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Hardcoded-Cryptographic-Secrets.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Hash-Length-Extension-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Heartbleed.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Insecure-Error-Handling.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Insecure-Key-Storage.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Integral-Cryptanalysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Introduction-to-Cryptanalysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Invalid-Signature-Verification.md
-- [x] 04-Cryptography/Cryptographic-Attacks/IV-Reuse.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Key-Reuse.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Key-Substitution.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Known-Plaintext-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Linear-Cryptanalysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Logjam.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Lucky-Thirteen.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Man-in-the-Middle-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Meet-in-the-Middle-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Nonce-Reuse-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Padding-Oracle-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/POODLE.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Power-Analysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Preimage-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Protocol-Confusion.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Quantum-Cryptanalysis.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Reflection-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Related-Key-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Replay-Attacks-Crypto.md
-- [x] 04-Cryptography/Cryptographic-Attacks/ROBOT-Attack.md
-- [x] 04-Cryptography/Cryptographic-Attacks/RSA-Factorization-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Shor-Algorithm.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Side-Channel-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Small-Exponent-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Timing-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Timing-Safe-Comparison-Failures.md
-- [x] 04-Cryptography/Cryptographic-Attacks/TLS-Misconfiguration.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Unknown-Key-Share-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Weak-Cipher-Suite-Negotiation.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Weak-DH-Parameter-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Attacks/Weak-Random-Number-Generation.md
-- [x] 04-Cryptography/Cryptographic-Protocols/AEAD-in-TLS.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Authentication-Protocols.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Certificate-Exchange.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Certificate-Pinning.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Certificate-Verification.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Cipher-Suites.md
-- [x] 04-Cryptography/Cryptographic-Protocols/ClientHello.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Common-TLS-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Cryptographic-Protocols-in-IoT.md
-- [x] 04-Cryptography/Cryptographic-Protocols/DNSSEC.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Double-Ratchet-Algorithm.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Downgrade-Attacks.md
-- [x] 04-Cryptography/Cryptographic-Protocols/End-to-End-Encryption.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Finished-Messages.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Formal-Protocol-Analysis.md
-- [x] 04-Cryptography/Cryptographic-Protocols/HKDF-in-TLS.md
-- [x] 04-Cryptography/Cryptographic-Protocols/IKEv2.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Introduction-to-Cryptographic-Protocols.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Introduction-to-TLS.md
-- [x] 04-Cryptography/Cryptographic-Protocols/IPsec.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Kerberos.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Key-Establishment.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Key-Share.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Mutual-TLS.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Nonces-and-Challenges.md
-- [x] 04-Cryptography/Cryptographic-Protocols/OAuth2-Security.md
-- [x] 04-Cryptography/Cryptographic-Protocols/OpenID-Connect-Security.md
-- [x] 04-Cryptography/Cryptographic-Protocols/OpenPGP.md
-- [x] 04-Cryptography/Cryptographic-Protocols/OpenVPN.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Perfect-Forward-Secrecy-TLS.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Protocol-Design-Principles.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Protocol-Messages.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Protocol-Participants.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Protocol-State-Machines.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Protocol-Versioning.md
-- [x] 04-Cryptography/Cryptographic-Protocols/PSK.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Replay-Protection.md
-- [x] 04-Cryptography/Cryptographic-Protocols/S-MIME.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Secure-Email.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Secure-Group-Communication.md
-- [x] 04-Cryptography/Cryptographic-Protocols/ServerHello.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Session-Keys.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Session-Resumption.md
-- [x] 04-Cryptography/Cryptographic-Protocols/Signal-Protocol-Fundamentals.md
-- [x] 04-Cryptography/Cryptographic-Protocols/SSH.md
-- [x] 04-Cryptography/Cryptographic-Protocols/SSL-and-TLS-History.md
-- [x] 04-Cryptography/Cryptographic-Protocols/TLS-1.2.md
-- [x] 04-Cryptography/Cryptographic-Protocols/TLS-1.3.md
-- [x] 04-Cryptography/Cryptographic-Protocols/TLS-Configuration-and-Testing.md
-- [x] 04-Cryptography/Cryptographic-Protocols/TLS-Extensions.md
-- [x] 04-Cryptography/Cryptographic-Protocols/TLS-Handshake.md
-- [x] 04-Cryptography/Cryptographic-Protocols/WireGuard.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Adversary-Models.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Authentication.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Binary-Arithmetic.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Birthday-Bound.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Chinese-Remainder-Theorem.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Chosen-Ciphertext-Attacks.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Chosen-Plaintext-Attacks.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Ciphertext-Only-Attacks.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Classical-Cryptography.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Computational-Complexity-in-Cryptography.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Computational-Security.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Conditional-Probability.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Confidentiality.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Congruences.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Algorithms.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Primitives.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Schemes.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Security-Levels.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Standards-and-Recommendations.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Cryptography-vs-Cryptanalysis-vs-Cryptology.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Encryption-and-Decryption.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Entropy.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Euclidean-Algorithm.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Eulers-Theorem.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Eulers-Totient-Function.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Extended-Euclidean-Algorithm.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Fermats-Little-Theorem.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Fields.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Finite-Fields.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Forward-Secrecy.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Greatest-Common-Divisor.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Groups.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/History-and-Evolution-of-Cryptography.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Information-Theoretic-Security.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Information-Theory-Basics.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Integrity.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Introduction-to-Cryptography.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Kerckhoffs-Principle.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Keys-and-Keyspaces.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Known-Plaintext-Attacks.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Modern-Cryptography.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Modular-Arithmetic.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Multiplicative-Inverses.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Non-Repudiation.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Number-Systems.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Passive-and-Active-Attacks.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Perfect-Forward-Secrecy.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Plaintext-and-Ciphertext.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Polynomials-over-Finite-Fields.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Prime-Numbers.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Probability-Fundamentals.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Random-Variables.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Randomness-and-Entropy.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Rings.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Secure-Random-Number-Generation.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Security-Goals.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Security-Through-Obscurity.md
-- [x] 04-Cryptography/Cryptography-Fundamentals/Threat-Models.md
-- [x] 04-Cryptography/Hashing-and-MAC/Argon2.md
-- [x] 04-Cryptography/Hashing-and-MAC/Argon2id.md
-- [x] 04-Cryptography/Hashing-and-MAC/Authentication-vs-Integrity.md
-- [x] 04-Cryptography/Hashing-and-MAC/Avalanche-Effect.md
-- [x] 04-Cryptography/Hashing-and-MAC/bcrypt.md
-- [x] 04-Cryptography/Hashing-and-MAC/Birthday-Attacks-Hash.md
-- [x] 04-Cryptography/Hashing-and-MAC/BLAKE2.md
-- [x] 04-Cryptography/Hashing-and-MAC/BLAKE3.md
-- [x] 04-Cryptography/Hashing-and-MAC/CMAC.md
-- [x] 04-Cryptography/Hashing-and-MAC/Collision-Resistance.md
-- [x] 04-Cryptography/Hashing-and-MAC/Cryptographic-Hash-Functions.md
-- [x] 04-Cryptography/Hashing-and-MAC/Deterministic-Hashing.md
-- [x] 04-Cryptography/Hashing-and-MAC/GMAC.md
-- [x] 04-Cryptography/Hashing-and-MAC/Hash-Based-Authentication.md
-- [x] 04-Cryptography/Hashing-and-MAC/Hash-Comparison.md
-- [x] 04-Cryptography/Hashing-and-MAC/Hash-Length-and-Security.md
-- [x] 04-Cryptography/Hashing-and-MAC/Hash-Properties.md
-- [x] 04-Cryptography/Hashing-and-MAC/HKDF.md
-- [x] 04-Cryptography/Hashing-and-MAC/HMAC.md
-- [x] 04-Cryptography/Hashing-and-MAC/Introduction-to-Hash-Functions.md
-- [x] 04-Cryptography/Hashing-and-MAC/Key-Derivation-Functions.md
-- [x] 04-Cryptography/Hashing-and-MAC/Keyed-Hashing-Mistakes.md
-- [x] 04-Cryptography/Hashing-and-MAC/Keyed-Hashing.md
-- [x] 04-Cryptography/Hashing-and-MAC/MAC-vs-Digital-Signature.md
-- [x] 04-Cryptography/Hashing-and-MAC/MD5.md
-- [x] 04-Cryptography/Hashing-and-MAC/Memory-Hard-Functions.md
-- [x] 04-Cryptography/Hashing-and-MAC/Merkle-Damgard-Construction.md
-- [x] 04-Cryptography/Hashing-and-MAC/Message-Authentication-Codes.md
-- [x] 04-Cryptography/Hashing-and-MAC/Message-Integrity.md
-- [x] 04-Cryptography/Hashing-and-MAC/Padding-in-Hash-Functions.md
-- [x] 04-Cryptography/Hashing-and-MAC/Password-Cracking-Fundamentals.md
-- [x] 04-Cryptography/Hashing-and-MAC/Password-Hashing.md
-- [x] 04-Cryptography/Hashing-and-MAC/Password-Storage-Design.md
-- [x] 04-Cryptography/Hashing-and-MAC/PBKDF2.md
-- [x] 04-Cryptography/Hashing-and-MAC/Pepper.md
-- [x] 04-Cryptography/Hashing-and-MAC/Poly1305.md
-- [x] 04-Cryptography/Hashing-and-MAC/Preimage-Resistance.md
-- [x] 04-Cryptography/Hashing-and-MAC/Salt.md
-- [x] 04-Cryptography/Hashing-and-MAC/scrypt.md
-- [x] 04-Cryptography/Hashing-and-MAC/Second-Preimage-Resistance.md
-- [x] 04-Cryptography/Hashing-and-MAC/SHA-1.md
-- [x] 04-Cryptography/Hashing-and-MAC/SHA-2-Variants.md
-- [x] 04-Cryptography/Hashing-and-MAC/SHA-2.md
-- [x] 04-Cryptography/Hashing-and-MAC/SHA-3.md
-- [x] 04-Cryptography/Hashing-and-MAC/SHAKE128.md
-- [x] 04-Cryptography/Hashing-and-MAC/SHAKE256.md
-- [x] 04-Cryptography/Hashing-and-MAC/Sponge-Construction.md
-- [x] 04-Cryptography/Hashing-and-MAC/Timing-Safe-Comparison.md
-- [x] 04-Cryptography/Hashing-and-MAC/Work-Factors.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-AES-Structural-Demo.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-Caesar-Cipher.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-Educational-Hash.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-Euclidean-Algorithm.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-Memory-and-Cleanup.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-Modular-Exponentiation.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-Modular-Inverse.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-AES-GCM.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-Ed25519.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-HMAC.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-Random-Bytes.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-RSA.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-SHA-256.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-X25519.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-Substitution-Cipher.md
-- [x] 04-Cryptography/Practical-Implementations/C/C-XOR-and-Bit-Manipulation.md
-- [x] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Caesar-Frequency-Analysis-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/ECB-Pattern-Leakage.md
-- [x] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Educational-Brute-Force-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Nonce-Reuse-Demonstration.md
-- [x] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Padding-Oracle-Local-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Timing-Leakage-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Weak-Password-Hash-Analysis.md
-- [x] 04-Cryptography/Practical-Implementations/File-Encryption/File-Encryption-with-AES-GCM.md
-- [x] 04-Cryptography/Practical-Implementations/File-Encryption/File-Integrity-Checks.md
-- [x] 04-Cryptography/Practical-Implementations/File-Encryption/Streaming-File-Encryption.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Cloud-Key-Management.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Envelope-Encryption.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Environment-Variables-Secrets.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Hardware-Security-Modules.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Backup.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Derivation-Management.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Destruction.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Distribution.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Expiration.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Generation.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Revocation.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Rotation.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Separation.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Storage.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Key-Wrapping.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Secret-Management.md
-- [x] 04-Cryptography/Practical-Implementations/Key-Management/Trusted-Platform-Modules.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Architecture.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Certificate-Generation.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Certificate-Inspection.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Certificate-Verification.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Command-Summary.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Common-Errors.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Digital-Signatures.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-ECC-Key-Generation.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Engine-and-Providers.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Hashing.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-HMAC.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Installation-and-Version.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Key-Conversion.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-PEM-Conversion.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-PKCS12.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Random-Bytes.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-RSA-Key-Generation.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Symmetric-Encryption.md
-- [x] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-TLS-Testing.md
-- [x] 04-Cryptography/Practical-Implementations/Protocol-Implementation/Certificate-Chain-Building.md
-- [x] 04-Cryptography/Practical-Implementations/Protocol-Implementation/Local-HTTPS-Testing.md
-- [x] 04-Cryptography/Practical-Implementations/Protocol-Implementation/Local-TLS-Server.md
-- [x] 04-Cryptography/Practical-Implementations/Protocol-Implementation/SSH-Host-Key-Verification.md
-- [x] 04-Cryptography/Practical-Implementations/Python/AES-GCM-Decryption.md
-- [x] 04-Cryptography/Practical-Implementations/Python/AES-GCM-Encryption.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Argon2id-Password-Hashing.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Certificate-Inspection.md
-- [x] 04-Cryptography/Practical-Implementations/Python/ChaCha20-Poly1305.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Cryptographic-Test-Vectors.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Ed25519-Signatures.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Educational-Caesar-Cipher.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Educational-RSA.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Educational-Vigenere-Cipher.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Euclidean-Algorithm-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Extended-Euclidean-Algorithm-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Python/File-Integrity-Verification.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Frequency-Analysis-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Python/HKDF-Key-Derivation.md
-- [x] 04-Cryptography/Practical-Implementations/Python/HMAC-Generation-and-Verification.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Modular-Arithmetic-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Modular-Inverse-Lab.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Randomness-Analysis.md
-- [x] 04-Cryptography/Practical-Implementations/Python/RSA-with-Maintained-Library.md
-- [x] 04-Cryptography/Practical-Implementations/Python/Secure-File-Encryption.md
-- [x] 04-Cryptography/Practical-Implementations/Python/SHA-3-Hashing.md
-- [x] 04-Cryptography/Practical-Implementations/Python/SHA-256-Hashing.md
-- [x] 04-Cryptography/Practical-Implementations/Python/TLS-Connection-Inspection.md
-- [x] 04-Cryptography/Practical-Implementations/Python/X25519-Key-Exchange.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Authentication-Failure-Tests.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Boundary-Tests.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Interoperability-Tests.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Invalid-Key-and-Ciphertext-Tests.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Known-Answer-Tests.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Negative-Tests.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Nonce-Uniqueness-Tests.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Official-Test-Vectors.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Randomness-Checks.md
-- [x] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Round-Trip-Tests.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Advanced-Encryption-Standard.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AEAD-Comparison.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AEAD.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-AddRoundKey.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-CBC-with-Authentication.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-GCM-Encryption-and-Decryption.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-Internal-Architecture.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-Key-Expansion.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-Key-Sizes-and-Rounds.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-MixColumns.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-ShiftRows.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-State-Matrix.md
-- [x] 04-Cryptography/Symmetric-Cryptography/AES-SubBytes.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Authenticated-Encryption.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Authentication-Failure-Handling.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Block-Cipher-Mode-Comparison.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Block-Ciphers.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Blowfish.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Caesar-Cipher.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Camellia.md
-- [x] 04-Cryptography/Symmetric-Cryptography/CBC.md
-- [x] 04-Cryptography/Symmetric-Cryptography/CCM.md
-- [x] 04-Cryptography/Symmetric-Cryptography/CFB.md
-- [x] 04-Cryptography/Symmetric-Cryptography/ChaCha20-Poly1305-Implementation.md
-- [x] 04-Cryptography/Symmetric-Cryptography/ChaCha20.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Confusion-and-Diffusion.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Counter-Management.md
-- [x] 04-Cryptography/Symmetric-Cryptography/CTR.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Data-Encryption-Standard.md
-- [x] 04-Cryptography/Symmetric-Cryptography/ECB.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Feistel-Networks.md
-- [x] 04-Cryptography/Symmetric-Cryptography/File-Encryption-Streaming.md
-- [x] 04-Cryptography/Symmetric-Cryptography/GCM.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Hill-Cipher.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Initialization-Vectors.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Introduction-to-Symmetric-Cryptography.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Key-and-Nonce-Generation.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Key-Scheduling.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Misuse-Resistant-Encryption.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Monoalphabetic-Substitution-Cipher.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Nonce-Reuse-Symmetric.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Nonces.md
-- [x] 04-Cryptography/Symmetric-Cryptography/OFB.md
-- [x] 04-Cryptography/Symmetric-Cryptography/One-Time-Pad.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Padding-Oracle-Vulnerabilities.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Padding-Schemes.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Playfair-Cipher.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Secret-Key-Encryption.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Stream-Ciphers.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Substitution-and-Permutation.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Substitution-Permutation-Networks.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Transposition-Ciphers.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Triple-DES.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Twofish.md
-- [x] 04-Cryptography/Symmetric-Cryptography/Vigenere-Cipher.md
-- [x] 04-Cryptography/Symmetric-Cryptography/XTS.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Authenticated-Key-Exchange.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Certificate-Authorities.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Curve25519.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Curve-Parameters.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Diffie-Hellman-Key-Exchange.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Digital-Signature-Fundamentals.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Digital-Signatures.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Discrete-Logarithm-Problem.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/DSA.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/ECC-Security-Considerations.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/ECDLP.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/ECDSA.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Ed25519.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/EdDSA.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/ElGamal-Encryption.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/ElGamal-Signatures.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Elliptic-Curve-Diffie-Hellman.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Elliptic-Curve-Mathematics.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Elliptic-Curves-over-Finite-Fields.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Ephemeral-Diffie-Hellman.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Finite-Field-Diffie-Hellman.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Forward-Secrecy-DH.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Hybrid-Post-Quantum-Key-Exchange.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Introduction-to-ECC.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Introduction-to-Public-Key-Cryptography.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Introduction-to-RSA.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Key-Agreement.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Key-Encapsulation.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Key-Exchange.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Key-Formats.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Key-Pairs.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Lattice-Based-Cryptography.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Man-in-the-Middle-DH.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Mathematical-Foundations-Public-Key.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/ML-DSA.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/ML-KEM.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/NIST-Curves.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/PEM-and-DER.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/PKCS-Standards.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Point-Addition.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Point-Doubling.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Post-Quantum-Cryptography.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Public-and-Private-Keys.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Public-Key-Certificates.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Public-Key-Encryption.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Public-Key-Infrastructure.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Quantum-Computing-and-Cryptography.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Attacks.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Decryption.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Digital-Signatures.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Encryption.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Implementation-Mistakes.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Key-Generation.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Mathematical-Foundations.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Modular-Exponentiation.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-OAEP.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Padding.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-PSS.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/RSA-Security.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Scalar-Multiplication.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/SLH-DSA.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/Trapdoor-One-Way-Functions.md
+- [ ] 04-Cryptography/Asymmetric-Cryptography/X25519.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/BEAST.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Birthday-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Bleichenbacher-Attack.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Brute-Force-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Cache-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Certificate-Validation-Failures.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Chosen-Ciphertext-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Chosen-Ciphertext-Vulnerabilities.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Chosen-Plaintext-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Chosen-Prefix-Collision-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Collision-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Common-Modulus-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/CRIME-and-BREACH.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Cross-Protocol-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Dictionary-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Differential-Cryptanalysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Differential-Fault-Analysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Downgrade-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Electromagnetic-Analysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Fault-Injection.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Frequency-Analysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Grover-Algorithm.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Hardcoded-Cryptographic-Secrets.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Hash-Length-Extension-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Heartbleed.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Insecure-Error-Handling.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Insecure-Key-Storage.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Integral-Cryptanalysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Introduction-to-Cryptanalysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Invalid-Signature-Verification.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/IV-Reuse.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Key-Reuse.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Key-Substitution.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Known-Plaintext-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Linear-Cryptanalysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Logjam.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Lucky-Thirteen.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Man-in-the-Middle-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Meet-in-the-Middle-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Nonce-Reuse-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Padding-Oracle-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/POODLE.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Power-Analysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Preimage-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Protocol-Confusion.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Quantum-Cryptanalysis.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Reflection-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Related-Key-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Replay-Attacks-Crypto.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/ROBOT-Attack.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/RSA-Factorization-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Shor-Algorithm.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Side-Channel-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Small-Exponent-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Timing-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Timing-Safe-Comparison-Failures.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/TLS-Misconfiguration.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Unknown-Key-Share-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Weak-Cipher-Suite-Negotiation.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Weak-DH-Parameter-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Attacks/Weak-Random-Number-Generation.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/AEAD-in-TLS.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Authentication-Protocols.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Certificate-Exchange.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Certificate-Pinning.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Certificate-Verification.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Cipher-Suites.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/ClientHello.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Common-TLS-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Cryptographic-Protocols-in-IoT.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/DNSSEC.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Double-Ratchet-Algorithm.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Downgrade-Attacks.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/End-to-End-Encryption.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Finished-Messages.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Formal-Protocol-Analysis.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/HKDF-in-TLS.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/IKEv2.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Introduction-to-Cryptographic-Protocols.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Introduction-to-TLS.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/IPsec.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Kerberos.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Key-Establishment.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Key-Share.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Mutual-TLS.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Nonces-and-Challenges.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/OAuth2-Security.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/OpenID-Connect-Security.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/OpenPGP.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/OpenVPN.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Perfect-Forward-Secrecy-TLS.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Protocol-Design-Principles.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Protocol-Messages.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Protocol-Participants.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Protocol-State-Machines.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Protocol-Versioning.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/PSK.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Replay-Protection.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/S-MIME.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Secure-Email.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Secure-Group-Communication.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/ServerHello.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Session-Keys.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Session-Resumption.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/Signal-Protocol-Fundamentals.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/SSH.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/SSL-and-TLS-History.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/TLS-1.2.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/TLS-1.3.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/TLS-Configuration-and-Testing.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/TLS-Extensions.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/TLS-Handshake.md
+- [ ] 04-Cryptography/Cryptographic-Protocols/WireGuard.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Adversary-Models.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Authentication.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Binary-Arithmetic.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Birthday-Bound.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Chinese-Remainder-Theorem.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Chosen-Ciphertext-Attacks.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Chosen-Plaintext-Attacks.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Ciphertext-Only-Attacks.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Classical-Cryptography.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Computational-Complexity-in-Cryptography.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Computational-Security.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Conditional-Probability.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Confidentiality.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Congruences.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Algorithms.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Primitives.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Schemes.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Security-Levels.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Cryptographic-Standards-and-Recommendations.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Cryptography-vs-Cryptanalysis-vs-Cryptology.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Encryption-and-Decryption.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Entropy.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Euclidean-Algorithm.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Eulers-Theorem.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Eulers-Totient-Function.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Extended-Euclidean-Algorithm.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Fermats-Little-Theorem.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Fields.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Finite-Fields.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Forward-Secrecy.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Greatest-Common-Divisor.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Groups.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/History-and-Evolution-of-Cryptography.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Information-Theoretic-Security.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Information-Theory-Basics.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Integrity.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Introduction-to-Cryptography.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Kerckhoffs-Principle.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Keys-and-Keyspaces.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Known-Plaintext-Attacks.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Modern-Cryptography.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Modular-Arithmetic.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Multiplicative-Inverses.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Non-Repudiation.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Number-Systems.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Passive-and-Active-Attacks.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Perfect-Forward-Secrecy.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Plaintext-and-Ciphertext.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Polynomials-over-Finite-Fields.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Prime-Numbers.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Probability-Fundamentals.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Random-Variables.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Randomness-and-Entropy.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Rings.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Secure-Random-Number-Generation.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Security-Goals.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Security-Through-Obscurity.md
+- [ ] 04-Cryptography/Cryptography-Fundamentals/Threat-Models.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Argon2.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Argon2id.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Authentication-vs-Integrity.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Avalanche-Effect.md
+- [ ] 04-Cryptography/Hashing-and-MAC/bcrypt.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Birthday-Attacks-Hash.md
+- [ ] 04-Cryptography/Hashing-and-MAC/BLAKE2.md
+- [ ] 04-Cryptography/Hashing-and-MAC/BLAKE3.md
+- [ ] 04-Cryptography/Hashing-and-MAC/CMAC.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Collision-Resistance.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Cryptographic-Hash-Functions.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Deterministic-Hashing.md
+- [ ] 04-Cryptography/Hashing-and-MAC/GMAC.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Hash-Based-Authentication.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Hash-Comparison.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Hash-Length-and-Security.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Hash-Properties.md
+- [ ] 04-Cryptography/Hashing-and-MAC/HKDF.md
+- [ ] 04-Cryptography/Hashing-and-MAC/HMAC.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Introduction-to-Hash-Functions.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Key-Derivation-Functions.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Keyed-Hashing-Mistakes.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Keyed-Hashing.md
+- [ ] 04-Cryptography/Hashing-and-MAC/MAC-vs-Digital-Signature.md
+- [ ] 04-Cryptography/Hashing-and-MAC/MD5.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Memory-Hard-Functions.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Merkle-Damgard-Construction.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Message-Authentication-Codes.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Message-Integrity.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Padding-in-Hash-Functions.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Password-Cracking-Fundamentals.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Password-Hashing.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Password-Storage-Design.md
+- [ ] 04-Cryptography/Hashing-and-MAC/PBKDF2.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Pepper.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Poly1305.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Preimage-Resistance.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Salt.md
+- [ ] 04-Cryptography/Hashing-and-MAC/scrypt.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Second-Preimage-Resistance.md
+- [ ] 04-Cryptography/Hashing-and-MAC/SHA-1.md
+- [ ] 04-Cryptography/Hashing-and-MAC/SHA-2-Variants.md
+- [ ] 04-Cryptography/Hashing-and-MAC/SHA-2.md
+- [ ] 04-Cryptography/Hashing-and-MAC/SHA-3.md
+- [ ] 04-Cryptography/Hashing-and-MAC/SHAKE128.md
+- [ ] 04-Cryptography/Hashing-and-MAC/SHAKE256.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Sponge-Construction.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Timing-Safe-Comparison.md
+- [ ] 04-Cryptography/Hashing-and-MAC/Work-Factors.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-AES-Structural-Demo.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-Caesar-Cipher.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-Educational-Hash.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-Euclidean-Algorithm.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-Memory-and-Cleanup.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-Modular-Exponentiation.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-Modular-Inverse.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-AES-GCM.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-Ed25519.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-HMAC.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-Random-Bytes.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-RSA.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-SHA-256.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-OpenSSL-X25519.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-Substitution-Cipher.md
+- [ ] 04-Cryptography/Practical-Implementations/C/C-XOR-and-Bit-Manipulation.md
+- [ ] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Caesar-Frequency-Analysis-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/ECB-Pattern-Leakage.md
+- [ ] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Educational-Brute-Force-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Nonce-Reuse-Demonstration.md
+- [ ] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Padding-Oracle-Local-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Timing-Leakage-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Cryptanalysis-Labs/Weak-Password-Hash-Analysis.md
+- [ ] 04-Cryptography/Practical-Implementations/File-Encryption/File-Encryption-with-AES-GCM.md
+- [ ] 04-Cryptography/Practical-Implementations/File-Encryption/File-Integrity-Checks.md
+- [ ] 04-Cryptography/Practical-Implementations/File-Encryption/Streaming-File-Encryption.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Cloud-Key-Management.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Envelope-Encryption.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Environment-Variables-Secrets.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Hardware-Security-Modules.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Backup.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Derivation-Management.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Destruction.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Distribution.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Expiration.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Generation.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Revocation.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Rotation.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Separation.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Storage.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Key-Wrapping.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Secret-Management.md
+- [ ] 04-Cryptography/Practical-Implementations/Key-Management/Trusted-Platform-Modules.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Architecture.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Certificate-Generation.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Certificate-Inspection.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Certificate-Verification.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Command-Summary.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Common-Errors.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Digital-Signatures.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-ECC-Key-Generation.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Engine-and-Providers.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Hashing.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-HMAC.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Installation-and-Version.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Key-Conversion.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-PEM-Conversion.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-PKCS12.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Random-Bytes.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-RSA-Key-Generation.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-Symmetric-Encryption.md
+- [ ] 04-Cryptography/Practical-Implementations/OpenSSL/OpenSSL-TLS-Testing.md
+- [ ] 04-Cryptography/Practical-Implementations/Protocol-Implementation/Certificate-Chain-Building.md
+- [ ] 04-Cryptography/Practical-Implementations/Protocol-Implementation/Local-HTTPS-Testing.md
+- [ ] 04-Cryptography/Practical-Implementations/Protocol-Implementation/Local-TLS-Server.md
+- [ ] 04-Cryptography/Practical-Implementations/Protocol-Implementation/SSH-Host-Key-Verification.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/AES-GCM-Decryption.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/AES-GCM-Encryption.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Argon2id-Password-Hashing.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Certificate-Inspection.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/ChaCha20-Poly1305.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Cryptographic-Test-Vectors.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Ed25519-Signatures.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Educational-Caesar-Cipher.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Educational-RSA.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Educational-Vigenere-Cipher.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Euclidean-Algorithm-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Extended-Euclidean-Algorithm-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/File-Integrity-Verification.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Frequency-Analysis-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/HKDF-Key-Derivation.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/HMAC-Generation-and-Verification.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Modular-Arithmetic-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Modular-Inverse-Lab.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Randomness-Analysis.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/RSA-with-Maintained-Library.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/Secure-File-Encryption.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/SHA-3-Hashing.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/SHA-256-Hashing.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/TLS-Connection-Inspection.md
+- [ ] 04-Cryptography/Practical-Implementations/Python/X25519-Key-Exchange.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Authentication-Failure-Tests.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Boundary-Tests.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Interoperability-Tests.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Invalid-Key-and-Ciphertext-Tests.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Known-Answer-Tests.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Negative-Tests.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Nonce-Uniqueness-Tests.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Official-Test-Vectors.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Randomness-Checks.md
+- [ ] 04-Cryptography/Practical-Implementations/Testing-and-Validation/Round-Trip-Tests.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Advanced-Encryption-Standard.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AEAD-Comparison.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AEAD.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-AddRoundKey.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-CBC-with-Authentication.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-GCM-Encryption-and-Decryption.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-Internal-Architecture.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-Key-Expansion.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-Key-Sizes-and-Rounds.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-MixColumns.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-ShiftRows.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-State-Matrix.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/AES-SubBytes.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Authenticated-Encryption.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Authentication-Failure-Handling.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Block-Cipher-Mode-Comparison.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Block-Ciphers.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Blowfish.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Caesar-Cipher.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Camellia.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/CBC.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/CCM.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/CFB.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/ChaCha20-Poly1305-Implementation.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/ChaCha20.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Confusion-and-Diffusion.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Counter-Management.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/CTR.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Data-Encryption-Standard.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/ECB.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Feistel-Networks.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/File-Encryption-Streaming.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/GCM.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Hill-Cipher.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Initialization-Vectors.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Introduction-to-Symmetric-Cryptography.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Key-and-Nonce-Generation.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Key-Scheduling.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Misuse-Resistant-Encryption.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Monoalphabetic-Substitution-Cipher.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Nonce-Reuse-Symmetric.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Nonces.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/OFB.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/One-Time-Pad.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Padding-Oracle-Vulnerabilities.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Padding-Schemes.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Playfair-Cipher.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Secret-Key-Encryption.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Stream-Ciphers.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Substitution-and-Permutation.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Substitution-Permutation-Networks.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Transposition-Ciphers.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Triple-DES.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Twofish.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/Vigenere-Cipher.md
+- [ ] 04-Cryptography/Symmetric-Cryptography/XTS.md
 - [ ] 05-Linux-and-Ethical-Hacking-Tools/README.md
 - [ ] 06-Operating-System-Security/README.md
 - [ ] 07-Web-Security/README.md

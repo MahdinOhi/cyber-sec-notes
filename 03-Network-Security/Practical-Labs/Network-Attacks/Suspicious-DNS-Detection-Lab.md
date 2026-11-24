@@ -97,7 +97,7 @@ Every address is inside `192.168.56.0/24`; `.test` is reserved for testing so no
 - Bound the experiment: generate a handful of queries (for example 20), not a flood.
 - Snapshot before installing or changing Suricata/Zeek configuration, and restore afterwards.
 - Do not install or use real DNS tunneling/exfiltration tools against any external service. The generated strings are harmless random labels.
-- Use only the dummy credentials `labuser` / `Lab-Only-Password-123` and never capture real user traffic.
+- Use only the dummy credentials `labuser` / `Lab-Only-Password-123` and never capture real user traffic. Never target a public IP address or a third-party system.
 - Treat the outputs as detection practice, not as a signature to copy blindly into production.
 
 ## Initial Configuration

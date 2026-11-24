@@ -6,7 +6,7 @@ reinstall — or a vault restored from a backup that kept the notes and
 not the plugin folder — can get everything back.
 
 - vault: obs-cybersec
-- written: 2026-11-24 02:16:40
+- written: 2026-11-24 02:20:03
 
 ```json
 {
@@ -624,7 +624,7 @@ not the plugin folder — can get everything back.
     "titlePage": true,
     "sectionTitles": true,
     "pageBreaks": true,
-    "runningHeaderOn": false,
+    "runningHeaderOn": true,
     "author": "",
     "divider": "#",
     "a4": true,
@@ -633,7 +633,7 @@ not the plugin folder — can get everything back.
     "snippetCss": false,
     "folderHeadings": false,
     "wordCountOnTitle": true,
-    "bookHeading": true,
+    "bookHeading": false,
     "pageNumbers": true,
     "keepFrontmatter": false,
     "keepComments": false,
@@ -651,7 +651,7 @@ not the plugin folder — can get everything back.
     "smartQuotes": false,
     "roundWordCount": true,
     "outFolder": "",
-    "toc": true,
+    "toc": false,
     "headerText": "",
     "tocTitle": "",
     "headerLeft": false,

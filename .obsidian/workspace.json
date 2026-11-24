@@ -4,37 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "27c823a7ca2fed87",
+        "id": "fba60cca118a4f6f",
         "type": "tabs",
         "children": [
           {
-            "id": "b497011063c0dc4d",
+            "id": "f8bf91ec17edf3c4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "04-Cryptography/README.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "README"
-            }
-          }
-        ]
-      },
-      {
-        "id": "a94287e545b161a7",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "baa61918513a1975",
-            "type": "leaf",
-            "state": {
-              "type": "word-smith-export",
+              "type": "graph",
               "state": {},
-              "icon": "file-output",
-              "title": "Export"
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -125,7 +105,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "04-Cryptography/README.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +166,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01-Networking-Fundamentals/Protocols/TLS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,7 +174,8 @@
               "title": "Outline"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -214,38 +193,38 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "ea8886a845362e7d",
+  "active": "f8bf91ec17edf3c4",
   "lastOpenFiles": [
-    "04-Cryptography/PROGRESS.md",
-    "02-System-Security/LEARNING-PLAN.md",
-    "CyberSec 24-11-2026 02-14.pdf",
-    "01-Networking-Fundamentals/LEARNING-PLAN.md",
     "01-Networking-Fundamentals/PROGRESS.md",
-    "01-Networking-Fundamentals/README.md",
+    "01-Networking-Fundamentals/LEARNING-PLAN.md",
+    "01-Networking-Fundamentals/Protocols/TLS.md",
+    "01-Networking-Fundamentals/Protocols/DTLS.md",
+    "04-Cryptography/Asymmetric-Cryptography/NIST-Curves.md",
+    "04-Cryptography/Asymmetric-Cryptography/Discrete-Logarithm-Problem.md",
+    "04-Cryptography/Asymmetric-Cryptography/Digital-Signatures.md",
+    "04-Cryptography/Asymmetric-Cryptography/Digital-Signature-Fundamentals.md",
+    "04-Cryptography/Asymmetric-Cryptography/Diffie-Hellman-Key-Exchange.md",
+    "04-Cryptography/Asymmetric-Cryptography/Curve25519.md",
+    "README.md",
+    "Untitled.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Data-Frames.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Wireless-Channel-Selection.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Capture-Analysis.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Handshake-Concepts.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Packet-Capture-Wireless.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Aircrack-ng-Tool.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Aireplay-ng.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Airodump-ng.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Airmon-ng.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Wireless-Interface-Inspection.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Managed-Mode.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Monitor-Mode.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Aircrack-ng-Architecture.md",
+    "05-Linux-and-Ethical-Hacking-Tools/Wireless-Tools/Aircrack-ng/Aircrack-ng-Overview.md",
+    "CyberSec 24-11-2026 02-14.pdf",
     "CyberSec 24-11-2026 02-11.pdf",
-    "Word-Smith/ws-structure.md",
-    "Word-Smith/ws-settings.md",
     "Word-Smith",
-    "17-Templates/Vulnerability-Note.md",
-    "17-Templates/Troubleshooting.md",
-    "17-Templates/Protocol-Note.md",
-    "17-Templates/Case-Study.md",
-    "17-Templates/Attack-Technique.md",
-    "17-Templates/Algorithm-Note.md",
-    "03-Network-Security/Security-Fundamentals/Zero-Trust-Architecture.md",
     "16-Reconnaissance",
-    "04-Cryptography/Cryptography-Fundamentals/Cryptographic-Standards-and-Recommendations.md",
-    "04-Cryptography/Cryptography-Fundamentals/Computational-Complexity-in-Cryptography.md",
-    "04-Cryptography/Cryptography-Fundamentals/Birthday-Bound.md",
-    "04-Cryptography/Cryptography-Fundamentals/Cryptographic-Security-Levels.md",
-    "04-Cryptography/Cryptography-Fundamentals/Secure-Random-Number-Generation.md",
-    "04-Cryptography/Cryptography-Fundamentals/Randomness-and-Entropy.md",
-    "04-Cryptography/Practical-Implementations/Testing-and-Validation/Interoperability-Tests.md",
-    "04-Cryptography/Practical-Implementations/Testing-and-Validation/Randomness-Checks.md",
-    "04-Cryptography/Practical-Implementations/Testing-and-Validation/Boundary-Tests.md",
-    "04-Cryptography/Cryptography-Fundamentals/Ciphertext-Only-Attacks.md",
-    "04-Cryptography/Cryptography-Fundamentals/Known-Plaintext-Attacks.md",
-    "04-Cryptography/Practical-Implementations/Testing-and-Validation/Invalid-Key-and-Ciphertext-Tests.md",
     "04-Cryptography/Practical-Implementations/Testing-and-Validation",
     "server.cer",
     "04-Cryptography/Practical-Implementations/Cryptanalysis-Labs",
