@@ -4,6 +4,25 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-25 — Operating System Security series completed
+
+- **Action:** Built the complete Operating System Security textbook series in `06-Operating-System-Security/` for a Computer Science undergraduate. The module was empty at the start (seven pre-existing directories and a 0-byte README); no existing notes were overwritten.
+- **Files created:** 344 substantive notes plus `LEARNING-PLAN.md`, `PROGRESS.md`, `README.md`, and `ISSUES.md`.
+  - `Access-Control/` — 52 notes: AAA, access-control matrix, reference monitor, DAC/MAC/RBAC/ABAC, least privilege, Linux users and file permissions, SUID/SGID/capabilities, Windows tokens/SIDs/descriptors, SELinux and AppArmor.
+  - `Boot-Security/` — 42 notes: BIOS/UEFI, boot loaders, Secure Boot key hierarchy, TPM 2.0, measured and trusted boot, BitLocker, bootkits and firmware threats.
+  - `Linux-Security/` — 47 notes: kernel security architecture, LSM, capabilities, namespaces, cgroups, seccomp, SELinux, AppArmor, PAM, Netfilter, audit subsystem, hardening.
+  - `Memory-Protection/` — 49 notes: MMU and paging, ASLR/DEP/NX, stack and heap corruption, sanitizers, CFI, shadow stacks, CET and pointer authentication.
+  - `Process-Security/` — 42 notes: process lifecycle, scheduling, credentials, namespaces and Job Objects, injection concepts, monitoring and incident-response telemetry.
+  - `Windows-Security/` — 53 notes: NT architecture, executive managers, authentication stack, access tokens and integrity levels, UAC, Defender, Credential Guard, event logging and baselines.
+  - `Practical-Labs/` — 59 labs in seven categories: Access Control, Boot Security, Linux Security, Memory Protection, Process Security, Windows Security, Security Auditing and Troubleshooting. Every lab has the 18 required H2 sections in exact order.
+- **Files updated:** `PROGRESS.md` from 344 NOT_STARTED rows to 344 COMPLETED rows with date 2026-11-25; `ISSUES.md` with final findings; root `MEMORY.md` with series structure, progress and known issues.
+- **Validation performed:** structural validation 344/344 clean (frontmatter, key-idea callouts, references with access dates, language-tagged code fences, resolving Obsidian links, Mermaid grammar, lab section order and presence). All 336 Mermaid diagrams rendered successfully with mermaid-cli 12.2.0 (336/336, no errors). All 344 basenames are unique inside the domain and all 344 planned files exist. Roughly 827,000 words total. Validation was local; no external validation agents were used.
+- **Problems found and fixed:** three `[[I/O-Manager]]` links retargeted to `I-O-Manager.md`; `[[NIST SP 800-53 Rev. 5]]` and `[[MITRE ATT&CK T1059]]` converted to plain text; the concept note `ASLR-Verification-Lab.md` renamed to `ASLR-Verification.md` to remove a duplicate basename shared with a lab, with six inbound links and the plan/tracker entries updated. A tracker path typo (`I/O-Manager.md`) was corrected.
+- **Known issues:** no commands were executed on live systems; all output is illustrative. The Windows chapter averages 1,537 words and labs average 2,026 words, below the aspirational depth targets; recorded as DEFERRED. Reference URLs were curated from primary sources but not individually re-fetched. No diagram was opened in a live Obsidian instance.
+- **Remaining work:** spot-check version-sensitive commands and event/PCR values on target systems and deepen the shortest Windows notes and labs in a later editorial pass.
+
+---
+
 ## 2026-11-25 — Linux and Ethical Hacking Tools series completed
 
 - **Final validation:** all 433 Mermaid diagrams render successfully with mermaid-cli 12.2.0 (433/433, 0 failures) after fixing invalid flowchart node syntax in nine Tool-Usage-Templates notes. Structural validation 655/655 clean. `ISSUES.md` records 17 issue classes with statuses.

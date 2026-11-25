@@ -3,7 +3,7 @@ title: Project Memory
 tags:
   - memory
   - project
-updated: 2026-11-23
+updated: 2026-11-25
 ---
 
 # Project Memory
@@ -30,6 +30,16 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Nmap is intentionally split: theory in `Reconnaissance-Tools/Nmap/`, practical enumeration in `Scanning-and-Enumeration/Nmap/` (path-text links, no duplicated theory).
 - All command output is illustrative; no live tool execution in this environment. Version baselines: Ubuntu 24.04 / Kali 2025.x, Nmap 7.9x, Wireshark 4.x, tcpdump 4.99.x, Burp current, ZAP 2.16.x, Hashcat 6.2.x, John 1.9 Jumbo, Metasploit 6.4.x, Aircrack-ng 1.7.x.
 - Seven read-only validation subagents failed on provider free-usage limits and produced no findings. Validation was completed locally; see `ISSUES.md`.
+
+### Operating System Security series structure
+
+- `06-Operating-System-Security/` is a seven-module textbook series for a Computer Science undergraduate. Module directories: `Access-Control/` (52), `Boot-Security/` (42), `Linux-Security/` (47), `Memory-Protection/` (49), `Process-Security/` (42), `Windows-Security/` (53), and `Practical-Labs/` (59 labs in 7 categories). All directories pre-existed; none were created for this work.
+- Roadmap `06-Operating-System-Security/LEARNING-PLAN.md`; status `PROGRESS.md`; index `README.md`; issue ledger `ISSUES.md`.
+- Total 344 notes, about 827,000 words. All notes have `type` and `status` frontmatter, a key-idea callout, references with `Accessed 2026-11-25`, and five depth levels where applicable. Every lab has 18 required H2 sections in exact order.
+- All 336 Mermaid diagrams render successfully with mermaid-cli 12.2.0. Structural validation 344/344 clean. `PROGRESS.md` shows 344/344.
+- One duplicate basename was resolved: the concept note `ASLR-Verification-Lab` was renamed to `ASLR-Verification` because a lab with the original name also exists in `Practical-Labs/Memory-Protection/`. Basenames are now unique inside this domain.
+- Cross-domain material uses plain path text, not `[[...]]` links. Duplicate basenames across different domains are tolerated under the existing vault convention.
+- All commands and output are illustrative; no live host execution. The Windows chapter and many labs sit below the word-count target; see `ISSUES.md`.
 
 ### Network Security series structure
 
@@ -100,6 +110,7 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-24: `03-Network-Security/` series completed after a mid-task status check. 308 notes, 9 lab categories, roughly 596,000 words, 291 Mermaid diagrams. Structural validation 308/308 clean; all 61 labs have the 22 required sections in order; PROGRESS.md shows 308/308. TASK_TRACKER.md records all 14 writing tasks, the two stalled agents, their reassigned tails, and validation evidence.
 - 2026-11-24/25: `04-Cryptography/` series completed. 440 notes across seven modules and eight implementation/lab categories. Structural validation 440/440 clean. All 248 Mermaid diagrams render successfully with mermaid-cli 12.2.0. PROGRESS.md shows 440/440. Multiple writers executed Python code and verified official vectors; several verification results are recorded in root LOG.md.
 - 2026-11-25: `05-Linux-and-Ethical-Hacking-Tools/` series completed. 655 notes across nine directories. Structural validation 655/655 clean. All 433 Mermaid diagrams render successfully with mermaid-cli. The 7 missing Aircrack-ng notes and 1 missing IP range discovery note were written manually after the provider limit stopped the remaining writers. `ISSUES.md` records 17 issue classes (8 fixed, 6 false positives, 2 deferred). PROGRESS.md shows 655/655.
+- 2026-11-25: `06-Operating-System-Security/` series completed. 344 notes across six theory modules and seven lab categories (59 labs), about 827,000 words. Structural validation 344/344 clean; all 336 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 344/344. Four broken wiki links and one duplicate basename were fixed locally. All validation was local; no external validation agents were used.
 
 ---
 
@@ -115,3 +126,5 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - RFC 9846 (July 2026) obsoletes RFC 8446 as the TLS 1.3 specification. The Cryptography domain was updated, but earlier networking and network-security notes still cite RFC 8446 as current. Those domains were out of scope for this task; reconcile them in a future maintenance pass.
 - Module 5 protocol notes have word counts 1,321–2,567, well below the 2,500–4,500 target. Content was complete but concise; the writer flagged this as an unresolved deviation from the depth contract.
 - Provider free-usage limits affected later sessions: 8 Writing/validation subagents in `05-Linux-and-Ethical-Hacking-Tools/` failed and produced no output. Future large tasks should avoid depending on many parallel subagents under the same quota; local completion and validation is more reliable.
+- Operating System Security notes contain no live command output; all examples are illustrative. Version-sensitive items (Secure Boot PCR assignments, Sysmon schema, Windows event IDs, kernel options, tool releases) need checking on target systems.
+- Operating System Security Windows chapter averages 1,537 words and labs average 2,026 words; both are below the aspirational depth targets. Content is complete and the shortfall is recorded as DEFERRED in that domain's `ISSUES.md`.

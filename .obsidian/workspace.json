@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "fba60cca118a4f6f",
+        "id": "0c378fe99690d1f4",
         "type": "tabs",
         "children": [
           {
-            "id": "f8bf91ec17edf3c4",
+            "id": "258a6ace1f9d78e4",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ]
@@ -193,7 +193,7 @@
       "word-smith:Open the Word-Smith menu": false
     }
   },
-  "active": "f8bf91ec17edf3c4",
+  "active": "ea8886a845362e7d",
   "lastOpenFiles": [
     "01-Networking-Fundamentals/PROGRESS.md",
     "01-Networking-Fundamentals/LEARNING-PLAN.md",
