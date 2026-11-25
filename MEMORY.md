@@ -22,6 +22,15 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 
 ## Architecture Decisions
 
+### Linux and Ethical Hacking Tools series structure
+
+- `05-Linux-and-Ethical-Hacking-Tools/` is a command-level textbook for a Computer Science undergraduate. Nine directories: `Linux-Fundamentals/` (169), `Reconnaissance-Tools/` (75), `Scanning-and-Enumeration/` (59), `Network-Analysis-Tools/` (69), `Web-Security-Tools/` (89), `Password-and-Credential-Tools/` (58), `Exploitation-Tools/` (57), `Wireless-Tools/` (54), `Tool-Usage-Templates/` (15).
+- Roadmap `05-Linux-and-Ethical-Hacking-Tools/LEARNING-PLAN.md`; status `PROGRESS.md`; index `README.md`; issue ledger `ISSUES.md`.
+- Total 655 notes. All notes have `type: concept|tool|lab|template`, key-idea callouts, references with `Accessed 2026-11-25`, and only lab-scope private ranges.
+- Nmap is intentionally split: theory in `Reconnaissance-Tools/Nmap/`, practical enumeration in `Scanning-and-Enumeration/Nmap/` (path-text links, no duplicated theory).
+- All command output is illustrative; no live tool execution in this environment. Version baselines: Ubuntu 24.04 / Kali 2025.x, Nmap 7.9x, Wireshark 4.x, tcpdump 4.99.x, Burp current, ZAP 2.16.x, Hashcat 6.2.x, John 1.9 Jumbo, Metasploit 6.4.x, Aircrack-ng 1.7.x.
+- Seven read-only validation subagents failed on provider free-usage limits and produced no findings. Validation was completed locally; see `ISSUES.md`.
+
 ### Network Security series structure
 
 - `03-Network-Security/` is a four-module theory series plus a practical lab module, written for a Computer Science undergraduate with basic networking and programming.
@@ -90,6 +99,7 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-23: `02-System-Security/` series completed: 239 notes across 7 theory modules and 9 lab categories (46 labs), roughly 491,000 words total. LEARNING-PLAN.md, PROGRESS.md, and README.md written. Structural validation 239/239 clean: frontmatter, callouts, references with access dates, language-tagged code fences, resolving Obsidian links, no duplicate note names, and all 20 required lab sections in order. PROGRESS.md shows 239/239 completed.
 - 2026-11-24: `03-Network-Security/` series completed after a mid-task status check. 308 notes, 9 lab categories, roughly 596,000 words, 291 Mermaid diagrams. Structural validation 308/308 clean; all 61 labs have the 22 required sections in order; PROGRESS.md shows 308/308. TASK_TRACKER.md records all 14 writing tasks, the two stalled agents, their reassigned tails, and validation evidence.
 - 2026-11-24/25: `04-Cryptography/` series completed. 440 notes across seven modules and eight implementation/lab categories. Structural validation 440/440 clean. All 248 Mermaid diagrams render successfully with mermaid-cli 12.2.0. PROGRESS.md shows 440/440. Multiple writers executed Python code and verified official vectors; several verification results are recorded in root LOG.md.
+- 2026-11-25: `05-Linux-and-Ethical-Hacking-Tools/` series completed. 655 notes across nine directories. Structural validation 655/655 clean. All 433 Mermaid diagrams render successfully with mermaid-cli. The 7 missing Aircrack-ng notes and 1 missing IP range discovery note were written manually after the provider limit stopped the remaining writers. `ISSUES.md` records 17 issue classes (8 fixed, 6 false positives, 2 deferred). PROGRESS.md shows 655/655.
 
 ---
 
@@ -104,3 +114,4 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Module 5 EPSS API examples use the documented legacy FIRST endpoint; confirm against FIRST's current data page before building automation.
 - RFC 9846 (July 2026) obsoletes RFC 8446 as the TLS 1.3 specification. The Cryptography domain was updated, but earlier networking and network-security notes still cite RFC 8446 as current. Those domains were out of scope for this task; reconcile them in a future maintenance pass.
 - Module 5 protocol notes have word counts 1,321–2,567, well below the 2,500–4,500 target. Content was complete but concise; the writer flagged this as an unresolved deviation from the depth contract.
+- Provider free-usage limits affected later sessions: 8 Writing/validation subagents in `05-Linux-and-Ethical-Hacking-Tools/` failed and produced no output. Future large tasks should avoid depending on many parallel subagents under the same quota; local completion and validation is more reliable.

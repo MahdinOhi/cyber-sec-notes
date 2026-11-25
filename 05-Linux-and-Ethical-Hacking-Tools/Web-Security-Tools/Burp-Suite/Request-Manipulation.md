@@ -273,9 +273,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Request-Interception]], [[Repeater]], [[Match-and-Replace]], and [[Response-Analysis]]. Testing workflow is in [[Web-Security-Testing-Methodology]].
 

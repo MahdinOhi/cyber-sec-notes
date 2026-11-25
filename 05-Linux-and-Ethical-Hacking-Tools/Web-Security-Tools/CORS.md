@@ -220,7 +220,6 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Same-Origin-Policy]], [[HTTP-Headers]], [[Request-Manipulation]], and [[API-Testing-Burp]]. Vulnerability theory is in `07-Web-Security/ (see 07-Web-Security/README.md)`.
 

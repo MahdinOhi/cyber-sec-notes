@@ -248,7 +248,6 @@ Keep every exercise inside an authorised lab. Use a host only network, an intent
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Site-Map]], [[Target-Scope]], and [[Web-Security-Testing-Methodology]]. Content discovery through engagement tools is described in the official Burp testing workflow linked in the references. Vulnerability theory is in `07-Web-Security/ (see 07-Web-Security/README.md)`.
 

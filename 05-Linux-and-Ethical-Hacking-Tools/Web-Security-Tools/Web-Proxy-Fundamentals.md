@@ -273,7 +273,6 @@ Keep every exercise inside an authorised lab. Use a host only network, an intent
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Proxy-Burp]], [[Request-Interception]], [[Response-Analysis]], and [[Match-and-Replace]]. Transport theory is in `01-Networking-Fundamentals/`.
 

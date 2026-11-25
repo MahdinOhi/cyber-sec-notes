@@ -146,11 +146,11 @@ A short Mermaid flowchart works well in the decision guide. Keep labels short an
 
 ```mermaid
 flowchart TD
-    "Identify the task" --> "Check constraints"
-    "Check constraints" --> "GPU available"
-    "Check constraints" --> "CPU only"
-    "GPU available" --> "Choose tool A"
-    "CPU only" --> "Choose tool B"
+    n44["Identify the task"] --> n45["Check constraints"]
+    n46["Check constraints"] --> n47["GPU available"]
+    n48["Check constraints"] --> n49["CPU only"]
+    n50["GPU available"] --> n51["Choose tool A"]
+    n52["CPU only"] --> n53["Choose tool B"]
 ```
 
 ## 6. Common mistakes to avoid

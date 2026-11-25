@@ -262,7 +262,6 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Proxy-Burp]], [[HTTP-History]], [[Request-Manipulation]], and [[Match-and-Replace]]. The testing process is in [[Web-Security-Testing-Methodology]].
 

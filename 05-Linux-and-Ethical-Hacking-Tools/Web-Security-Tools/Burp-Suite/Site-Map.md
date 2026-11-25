@@ -220,9 +220,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Target-Scope]], [[Attack-Surface-Mapping]], [[HTTP-History]], and [[Scanner-Burp]]. Testing workflow is in [[Web-Security-Testing-Methodology]].
 

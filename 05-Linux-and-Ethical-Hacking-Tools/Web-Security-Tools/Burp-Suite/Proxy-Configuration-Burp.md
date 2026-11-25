@@ -229,9 +229,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Proxy-Burp]], [[Certificate-Installation]], [[HTTP-History]], and [[Troubleshooting-Burp]]. Networking background is in `01-Networking-Fundamentals/`.
 

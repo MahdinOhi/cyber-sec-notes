@@ -38,11 +38,11 @@ Before scanning a target, an assessor needs to know which IP addresses are in sc
 
 ### Sources of range information
 
-1. **DNS A and AAAA records** for the target domain and its subdomains give individual host addresses.
-2. **WHOIS / RDAP records** for those addresses give the registered network block and the organisation that holds it (see `Reconnaissance-Tools/Whois/`).
-3. **ASN registration data** links an organisation to the prefixes it announces in BGP (Border Gateway Protocol, the routing protocol of the internet).
-4. **Regional Internet Registry (RIR) databases** — ARIN, RIPE NCC, APNIC, LACNIC, AFRINIC — publish allocation and assignment data.
-5. **Certificate Transparency logs** and public asset inventories sometimes contain addresses or network names not found in DNS.
+1. DNS A and AAAA records for the target domain and its subdomains give individual host addresses.
+2. WHOIS / RDAP records for those addresses give the registered network block and the organisation that holds it (see `Reconnaissance-Tools/Whois/`).
+3. ASN registration data links an organisation to the prefixes it announces in BGP (Border Gateway Protocol, the routing protocol of the internet).
+4. Regional Internet Registry (RIR) databases — ARIN, RIPE NCC, APNIC, LACNIC, AFRINIC — publish allocation and assignment data.
+5. Certificate Transparency logs and public asset inventories sometimes contain addresses or network names not found in DNS.
 
 ### IPv4 versus IPv6 ranges
 

@@ -223,9 +223,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Scanner-Burp]], [[API-Testing-Burp]], [[Response-Analysis]], and [[Automation-Burp]]. Vulnerability theory is in `07-Web-Security/ (see 07-Web-Security/README.md)`.
 

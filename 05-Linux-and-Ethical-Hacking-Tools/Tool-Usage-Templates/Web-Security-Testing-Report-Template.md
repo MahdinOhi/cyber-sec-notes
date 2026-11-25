@@ -136,10 +136,10 @@ A short Mermaid flowchart can show the validation path from passive recording to
 
 ```mermaid
 flowchart TD
-    "Passive recording" --> "Automated alert"
-    "Automated alert" --> "Manual validation"
-    "Manual validation" --> "Confirmed finding"
-    "Manual validation" --> "False positive"
+    n74["Passive recording"] --> n75["Automated alert"]
+    n76["Automated alert"] --> n77["Manual validation"]
+    n78["Manual validation"] --> n79["Confirmed finding"]
+    n80["Manual validation"] --> n81["False positive"]
 ```
 
 ## 6. Common mistakes to avoid

@@ -223,7 +223,6 @@ Keep every exercise inside an authorised lab. Use a host only network, an intent
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Web-Security-Testing-Methodology]], [[Response-Analysis]], and [[HTTP-History]]. The engagement framework is in `08-Penetration-Testing/` and templates are in `09-Tool-Usage-Templates/`.
 

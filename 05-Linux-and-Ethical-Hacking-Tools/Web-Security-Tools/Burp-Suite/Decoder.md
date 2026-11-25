@@ -241,9 +241,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Sessions-Web]], [[Authentication-Web]], [[Request-Manipulation]], and [[API-Testing-Burp]]. Cryptographic background is in `04-Cryptography/`.
 

@@ -213,9 +213,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Burp-Suite-Overview]], [[Scanner-Burp]], [[Automation-Burp]], and [[Burp-Suite-Architecture]]. Official extension documentation is linked in the references.
 

@@ -259,9 +259,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Repeater]], [[Authorization-Web]], [[Response-Analysis]], and [[Automation-Burp]]. The GraphQL workflow is linked in the references.
 

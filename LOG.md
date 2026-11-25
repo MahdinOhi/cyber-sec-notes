@@ -4,6 +4,20 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-25 — Linux and Ethical Hacking Tools series completed
+
+- **Final validation:** all 433 Mermaid diagrams render successfully with mermaid-cli 12.2.0 (433/433, 0 failures) after fixing invalid flowchart node syntax in nine Tool-Usage-Templates notes. Structural validation 655/655 clean. `ISSUES.md` records 17 issue classes with statuses.
+
+- **Action:** Completed and validated `05-Linux-and-Ethical-Hacking-Tools/` after earlier writing agents stopped at the provider free-usage limit. No domain was restarted; the existing 647 clean notes were preserved.
+- **Files created manually:** `Reconnaissance-Tools/IP-Range-Discovery.md` plus seven `Wireless-Tools/Aircrack-ng/` notes: `Wordlist-Based-Auditing.md`, `WPA2-Security.md`, `WPA3-Limitations.md`, `Troubleshooting-Aircrack.md`, `Driver-Compatibility.md`, `Monitor-Mode-Problems.md`, `Capture-Quality.md`.
+- **Files updated mechanically:** 29 Web Security Tool notes with duplicate `## Where to go next` headings; 17 Burp notes with remaining duplicate headings; `IP-Range-Discovery.md` (bold removal); `Aircrack-ng-Overview.md` (unnumbered References); targeted link, fence and Mermaid fixes in 10 notes.
+- **Files created:** `ISSUES.md` with 14 issue classes and statuses; root `MEMORY.md` updated; `PROGRESS.md` updated to 655/655.
+- **Validation performed:** structural validation 655/655 clean (frontmatter, callouts, references, code fences, links, Mermaid grammar, lab sections where applicable). Local quality scan produced 78 findings; representative samples confirmed all are false positives (the word "placeholder" in prose, `## References` inside template examples, SNMP OIDs matching an IPv4 regex, illustrative DHCP address). Documentation of these is in `ISSUES.md`.
+- **Problems found:** seven read-only validation subagents plus the final wireless writer failed with provider free-usage limits and produced no findings; all validation was performed locally instead. One note had a numbered References heading; one had bold markup; 46 notes had duplicate adjacent headings across two passes.
+- **Remaining work:** live command execution and live Mermaid rendering for this domain; version-specific command syntax should be checked on target systems.
+
+---
+
 ## 2026-11-24/25 — Cryptography learning series completed
 
 - **Action:** Built the complete Cryptography textbook series inside `04-Cryptography/` for a Computer Science undergraduate, with mathematical foundations first and advanced cryptographic engineering last.

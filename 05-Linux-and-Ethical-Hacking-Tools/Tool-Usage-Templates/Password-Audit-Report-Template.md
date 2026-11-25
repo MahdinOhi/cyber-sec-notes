@@ -136,10 +136,10 @@ A short Mermaid flowchart can show the audit workflow in the methodology section
 
 ```mermaid
 flowchart TD
-    "Generate test hashes" --> "Identify format"
-    "Identify format" --> "Choose mode and wordlist"
-    "Choose mode and wordlist" --> "Run recovery"
-    "Run recovery" --> "Record evidence"
+    n18["Generate test hashes"] --> n19["Identify format"]
+    n20["Identify format"] --> n21["Choose mode and wordlist"]
+    n22["Choose mode and wordlist"] --> n23["Run recovery"]
+    n24["Run recovery"] --> n25["Record evidence"]
 ```
 
 ## 6. Common mistakes to avoid

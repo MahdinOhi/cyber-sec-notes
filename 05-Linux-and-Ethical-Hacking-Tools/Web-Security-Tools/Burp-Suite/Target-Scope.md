@@ -214,9 +214,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Site-Map]], [[Scanner-Burp]], [[Proxy-Burp]], and [[Web-Security-Testing-Methodology]]. Engagement boundaries are in `08-Penetration-Testing/`.
 

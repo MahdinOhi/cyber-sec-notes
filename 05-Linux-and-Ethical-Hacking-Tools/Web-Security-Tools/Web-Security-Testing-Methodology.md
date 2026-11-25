@@ -247,7 +247,6 @@ Keep every exercise inside an authorised lab. Use a host only network, an intent
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Attack-Surface-Mapping]], [[Request-Manipulation]], [[Response-Analysis]], and [[Security-Testing-Reports]]. The engagement framework is in `08-Penetration-Testing/`.
 

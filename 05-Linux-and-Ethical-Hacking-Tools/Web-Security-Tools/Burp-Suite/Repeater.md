@@ -261,7 +261,6 @@ Keep every exercise inside an authorised lab. Use a host only network, an intent
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Request-Manipulation]], [[Response-Analysis]], [[Intruder]], and [[HTTP-History]]. Testing workflow is in [[Web-Security-Testing-Methodology]].
 

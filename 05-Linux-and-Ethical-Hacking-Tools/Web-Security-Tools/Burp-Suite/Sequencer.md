@@ -239,9 +239,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Cookies]], [[Sessions-Web]], [[Decoder]], and [[Authentication-Web]]. Cryptographic background is in `04-Cryptography/` and vulnerability theory in `07-Web-Security/ (see 07-Web-Security/README.md)`.
 

@@ -272,7 +272,6 @@ Keep every exercise inside an authorised lab. Use a host only network, an intent
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Proxy-Burp]], [[Response-Analysis-Burp]], [[Repeater]], and [[Security-Testing-Reports]]. Testing process is in [[Web-Security-Testing-Methodology]].
 

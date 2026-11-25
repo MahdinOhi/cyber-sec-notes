@@ -241,9 +241,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Intruder]], [[Match-and-Replace]], [[Extensions-Burp]], and [[Web-Security-Testing-Methodology]]. Broader Bash and Python practice belongs in the command line and scripting notes of `05-Linux-and-Ethical-Hacking-Tools/Linux-Fundamentals/`.
 

@@ -263,7 +263,6 @@ Keep every exercise inside an authorised lab. Use a host only network, an intent
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Repeater]], [[Authentication-Web]], [[Automation-Burp]], and [[Web-Security-Testing-Methodology]]. Vulnerability theory is in `07-Web-Security/ (see 07-Web-Security/README.md)`.
 

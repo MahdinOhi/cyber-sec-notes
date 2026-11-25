@@ -133,10 +133,10 @@ A short Mermaid flowchart can show the analysis sequence in the methodology sect
 
 ```mermaid
 flowchart TD
-    "Load capture" --> "List conversations"
-    "List conversations" --> "Apply display filters"
-    "Apply display filters" --> "Record frame numbers"
-    "Record frame numbers" --> "Write findings"
+    n10["Load capture"] --> n11["List conversations"]
+    n12["List conversations"] --> n13["Apply display filters"]
+    n14["Apply display filters"] --> n15["Record frame numbers"]
+    n16["Record frame numbers"] --> n17["Write findings"]
 ```
 
 ## 6. Common mistakes to avoid

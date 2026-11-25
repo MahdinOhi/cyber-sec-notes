@@ -201,7 +201,6 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
 Read [[HTTPS-Tools]], [[Certificate-Installation]], [[Proxy-Burp]], and [[Troubleshooting-Burp]]. Transport theory is in `01-Networking-Fundamentals/`.
 

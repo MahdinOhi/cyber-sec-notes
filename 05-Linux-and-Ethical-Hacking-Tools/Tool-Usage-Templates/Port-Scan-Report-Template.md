@@ -130,10 +130,10 @@ A short Mermaid flowchart can show how scan input becomes evidence in the method
 
 ```mermaid
 flowchart TD
-    "Authorized target list" --> "Port scan"
-    "Port scan" --> "Version probe"
-    "Version probe" --> "Evidence files"
-    "Evidence files" --> "Findings"
+    n26["Authorized target list"] --> n27["Port scan"]
+    n28["Port scan"] --> n29["Version probe"]
+    n30["Version probe"] --> n31["Evidence files"]
+    n32["Evidence files"] --> n33["Findings"]
 ```
 
 ## 6. Common mistakes to avoid

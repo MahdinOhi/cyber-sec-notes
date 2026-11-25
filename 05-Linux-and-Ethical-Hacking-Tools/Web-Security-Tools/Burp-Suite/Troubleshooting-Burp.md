@@ -244,9 +244,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Proxy-Configuration-Burp]], [[Certificate-Installation]], [[Proxy-Burp]], and [[Burp-Suite-Overview]]. Official troubleshooting pages are linked below.
 

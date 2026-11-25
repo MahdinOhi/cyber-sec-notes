@@ -143,12 +143,12 @@ A short Mermaid flowchart can show the branching method when several causes are 
 
 ```mermaid
 flowchart TD
-    "Symptom observed" --> "Snapshot taken"
-    "Snapshot taken" --> "Narrow checks"
-    "Narrow checks" --> "Cause identified"
-    "Cause identified" --> "One change"
-    "One change" --> "Verify"
-    "Verify" --> "Document"
+    n54["Symptom observed"] --> n55["Snapshot taken"]
+    n56["Snapshot taken"] --> n57["Narrow checks"]
+    n58["Narrow checks"] --> n59["Cause identified"]
+    n60["Cause identified"] --> n61["One change"]
+    n62["One change"] --> n63["Verify"]
+    n64["Verify"] --> n65["Document"]
 ```
 
 ## 6. Common mistakes to avoid

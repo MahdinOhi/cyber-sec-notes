@@ -277,7 +277,6 @@ Keep every exercise inside an authorised lab. Use a host only network, an intent
 
 ## Where to go next
 
-## Where to go next
 
 Read [[Proxy-Configuration-Burp]], [[HTTP-History]], [[Request-Interception]], and [[Certificate-Installation]]. Testing workflow is in [[Web-Security-Testing-Methodology]].
 

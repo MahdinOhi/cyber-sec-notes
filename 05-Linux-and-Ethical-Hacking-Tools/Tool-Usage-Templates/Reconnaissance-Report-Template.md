@@ -127,11 +127,11 @@ A short Mermaid flowchart can clarify the workflow in the methodology section wh
 
 ```mermaid
 flowchart TD
-    "Passive sources" --> "Record findings"
-    "Authorized scope" --> "Passive sources"
-    "Record findings" --> "Active discovery"
-    "Active discovery" --> "Evidence files"
-    "Evidence files" --> "Report findings"
+    n34["Passive sources"] --> n35["Record findings"]
+    n36["Authorized scope"] --> n37["Passive sources"]
+    n38["Record findings"] --> n39["Active discovery"]
+    n40["Active discovery"] --> n41["Evidence files"]
+    n42["Evidence files"] --> n43["Report findings"]
 ```
 
 The diagram shows that scope governs both phases and that all findings pass through recorded evidence before reaching the report.

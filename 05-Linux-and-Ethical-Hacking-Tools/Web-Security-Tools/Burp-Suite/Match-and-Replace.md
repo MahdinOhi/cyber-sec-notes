@@ -227,9 +227,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Proxy-Burp]], [[Request-Manipulation]], [[Authorization-Web]], and [[HTTP-Headers]]. Access control theory is in `07-Web-Security/ (see 07-Web-Security/README.md)`.
 

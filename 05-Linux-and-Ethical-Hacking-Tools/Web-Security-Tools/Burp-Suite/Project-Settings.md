@@ -211,9 +211,7 @@ Finally, keep the purpose in view. The objective is understanding how an applica
 
 ## Where to go next
 
-## Where to go next
 
-## Where to go next
 
 Read [[Target-Scope]], [[Collaborator]], and [[Burp-Suite-Architecture]]. The engagement framework is in `08-Penetration-Testing/`.
 
