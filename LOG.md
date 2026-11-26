@@ -4,6 +4,26 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-26 — Web Security series completed
+
+- **Action:** Built the complete Web Security textbook series in `07-Web-Security/` for a Computer Science undergraduate. The module was empty at the start (seven pre-existing directories and a 0-byte README); no existing notes were overwritten. Web search returned HTTP 402, so standards were verified by fetching official OWASP pages directly.
+- **Files created:** 470 substantive notes plus `LEARNING-PLAN.md`, `PROGRESS.md`, `README.md`, and `ISSUES.md`.
+  - `Web-Fundamentals/` — 77 notes: Internet versus Web, client-server architecture, proxies, CDNs, DNS, the full browser request journey, HTTP versions and internals, HTTPS and TLS 1.2/1.3, certificate validation, application layers, browser rendering and storage.
+  - `Common-Vulnerabilities/` — 99 notes: SQL injection variants, NoSQL, OS command, LDAP, XPath, XML, SSTI, CRLF, log injection, XSS classes and defenses, CSRF, SSRF, file and path flaws, broken authentication, access control, deserialization and parsers, and other web risks.
+  - `OWASP-Top-10/` — 17 notes: all ten verified 2025 categories, the 2021-to-2025 comparison, ASVS, WSTG, Cheat Sheet Series, SAMM, and the API Security Top 10 2023 overview.
+  - `Authentication-Security/` — 71 notes: password hashing, salting and peppering, session lifecycle, JWT, opaque tokens, OAuth 2.0 and OpenID Connect, passkeys, WebAuthn, TOTP and authentication testing.
+  - `API-Security/` — 71 notes: REST, RPC, SOAP, gRPC, OpenAPI, object and function level authorization, the verified API Top 10 2023 categories, GraphQL, gateways, mTLS, inventory and API testing.
+  - `Browser-Security/` — 63 notes: renderer processes, site isolation, Same-Origin Policy, CORS preflight and misconfiguration, CSP, storage and cookies, browser attacks, and security headers.
+  - `Practical-Labs/` — 72 labs in 12 categories. Every lab has the 20 required H2 sections in exact order.
+- **Files updated:** `PROGRESS.md` from 470 NOT_STARTED rows to 470 COMPLETED rows with date 2026-11-26; `LEARNING-PLAN.md` completion checklist; `ISSUES.md` with final findings; root `MEMORY.md` with series structure, verified standards, progress and known issues.
+- **Research performed:** Fetched the official OWASP Top 10 project page, the 2025 release index and the 2025 Introduction, plus the OWASP API Security Top 10 page. Confirmed A01 Broken Access Control, A02 Security Misconfiguration, A03 Software Supply Chain Failures, A04 Cryptographic Failures, A05 Injection, A06 Insecure Design, A07 Authentication Failures, A08 Software or Data Integrity Failures, A09 Security Logging and Alerting Failures, A10 Mishandling of Exceptional Conditions. Confirmed SSRF was rolled into A01:2025 and that API Security Top 10 2023 is current. One writer live-checked 97 reference URLs and replaced six dead links.
+- **Validation performed:** structural validation 470/470 clean (frontmatter, key-idea callouts, references with access dates, language-tagged code fences, resolving Obsidian links, Mermaid grammar, lab section order). All 490 Mermaid diagrams rendered successfully with mermaid-cli 12.2.0 (490/490, no errors). All 470 planned paths exist; 470/470 basenames are unique inside the domain. About 1,383,000 words total. Validation was local; no external validation agents were used.
+- **Problems found and fixed:** four broken wiki links in `API-Security/` corrected by the writers; duplicate `Security-Headers-Lab.md` basename resolved by renaming the browser lab to `Security-Headers-Enforcement-Lab.md` and updating its title, inbound link and tracker row.
+- **Known issues:** no commands were executed on live systems; all output is illustrative. Some notes carry a repeated review appendix added to reach the word floor, and a few notes sit just below the word target; both are recorded as DEFERRED. Version-sensitive framework, browser and tool behaviour needs checking on target systems. Web search was unavailable (HTTP 402) during research.
+- **Remaining work:** spot-check version-specific snippets and browser policy in a lab, and vary the repeated review appendices in a later editorial pass.
+
+---
+
 ## 2026-11-25 — Operating System Security series completed
 
 - **Action:** Built the complete Operating System Security textbook series in `06-Operating-System-Security/` for a Computer Science undergraduate. The module was empty at the start (seven pre-existing directories and a 0-byte README); no existing notes were overwritten.

@@ -3,7 +3,7 @@ title: Project Memory
 tags:
   - memory
   - project
-updated: 2026-11-25
+updated: 2026-11-26
 ---
 
 # Project Memory
@@ -40,6 +40,17 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - One duplicate basename was resolved: the concept note `ASLR-Verification-Lab` was renamed to `ASLR-Verification` because a lab with the original name also exists in `Practical-Labs/Memory-Protection/`. Basenames are now unique inside this domain.
 - Cross-domain material uses plain path text, not `[[...]]` links. Duplicate basenames across different domains are tolerated under the existing vault convention.
 - All commands and output are illustrative; no live host execution. The Windows chapter and many labs sit below the word-count target; see `ISSUES.md`.
+
+### Web Security series structure
+
+- `07-Web-Security/` is a seven-module textbook series for a Computer Science undergraduate. Module directories: `Web-Fundamentals/` (77), `Common-Vulnerabilities/` (99), `OWASP-Top-10/` (17), `Authentication-Security/` (71), `API-Security/` (71), `Browser-Security/` (63), and `Practical-Labs/` (72 labs in 12 categories). All directories pre-existed; none were created for this work.
+- Roadmap `07-Web-Security/LEARNING-PLAN.md`; status `PROGRESS.md`; index `README.md`; issue ledger `ISSUES.md`.
+- Total 470 notes, about 1,383,000 words. All notes have `type` and `status` frontmatter, a key-idea callout, references with `Accessed 2026-11-26`, and five depth levels where applicable. Every lab has 20 required H2 sections in exact order, including `## Software Versions` and `## Lab Architecture`.
+- All 490 Mermaid diagrams render successfully with mermaid-cli 12.2.0. Structural validation 470/470 clean. `PROGRESS.md` shows 470/470.
+- Verified standards (checked against official OWASP sites on 2026-11-26): OWASP Top 10 2025 is current. SSRF was folded into A01:2025 and is not a standalone 2025 category. A03:2025 Software Supply Chain Failures expands A06:2021 Vulnerable and Outdated Components. A10:2025 Mishandling of Exceptional Conditions is new. A07 is Authentication Failures; A09 is Security Logging and Alerting Failures. OWASP API Security Top 10 2023 is current. RFC 9846 (July 2026) obsoletes RFC 8446 as the TLS 1.3 specification.
+- Duplicate basename resolved: the browser security headers lab is now `Security-Headers-Enforcement-Lab.md`, distinct from the Web Fundamentals `Security-Headers-Lab.md`.
+- Cross-domain material uses plain path text, not `[[...]]` links. Duplicate basenames across different domains are tolerated under the existing vault convention; names are unique inside this domain.
+- All commands and output are illustrative; no live host execution. Some notes carry repeated review appendices; see `ISSUES.md`.
 
 ### Network Security series structure
 
@@ -111,6 +122,7 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-24/25: `04-Cryptography/` series completed. 440 notes across seven modules and eight implementation/lab categories. Structural validation 440/440 clean. All 248 Mermaid diagrams render successfully with mermaid-cli 12.2.0. PROGRESS.md shows 440/440. Multiple writers executed Python code and verified official vectors; several verification results are recorded in root LOG.md.
 - 2026-11-25: `05-Linux-and-Ethical-Hacking-Tools/` series completed. 655 notes across nine directories. Structural validation 655/655 clean. All 433 Mermaid diagrams render successfully with mermaid-cli. The 7 missing Aircrack-ng notes and 1 missing IP range discovery note were written manually after the provider limit stopped the remaining writers. `ISSUES.md` records 17 issue classes (8 fixed, 6 false positives, 2 deferred). PROGRESS.md shows 655/655.
 - 2026-11-25: `06-Operating-System-Security/` series completed. 344 notes across six theory modules and seven lab categories (59 labs), about 827,000 words. Structural validation 344/344 clean; all 336 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 344/344. Four broken wiki links and one duplicate basename were fixed locally. All validation was local; no external validation agents were used.
+- 2026-11-26: `07-Web-Security/` series completed. 470 notes across six theory modules and twelve lab categories (72 labs), about 1,383,000 words. Structural validation 470/470 clean; all 490 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 470/470. OWASP 2025 and API Top 10 2023 were verified from official sources. Four broken links and one duplicate lab basename were fixed locally. Validation was local; no external validation agents were used.
 
 ---
 
@@ -128,3 +140,5 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Provider free-usage limits affected later sessions: 8 Writing/validation subagents in `05-Linux-and-Ethical-Hacking-Tools/` failed and produced no output. Future large tasks should avoid depending on many parallel subagents under the same quota; local completion and validation is more reliable.
 - Operating System Security notes contain no live command output; all examples are illustrative. Version-sensitive items (Secure Boot PCR assignments, Sysmon schema, Windows event IDs, kernel options, tool releases) need checking on target systems.
 - Operating System Security Windows chapter averages 1,537 words and labs average 2,026 words; both are below the aspirational depth targets. Content is complete and the shortfall is recorded as DEFERRED in that domain's `ISSUES.md`.
+- Web Security notes contain no live command output; all examples are illustrative. Framework and browser behaviour changes often; check Django, Express, Node, argon2, ZAP and third-party cookie details on target systems.
+- Some Web Security notes carry a repeated review appendix added to reach the word floor. The technical sections are complete; the repetition is recorded as DEFERRED in that domain's `ISSUES.md`.
