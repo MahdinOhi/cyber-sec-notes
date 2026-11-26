@@ -4,6 +4,29 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-26 — Penetration Testing series completed
+
+- **Action:** Built the complete Penetration Testing textbook series in `08-Penetration-Testing/` for a Computer Science student. The module was empty at the start (ten pre-existing directories and a 0-byte README); no existing notes were overwritten. Research used direct official page fetches because web search returned HTTP 402.
+- **Files created:** 331 substantive notes plus `LEARNING-PLAN.md`, `PROGRESS.md`, `README.md`, and `ISSUES.md`.
+  - `Methodology/` — 30 notes: test types, black/white/gray box, internal and external, network/web/API/mobile/cloud/wireless/physical, red versus blue versus purple, lifecycle, pre-engagement, evidence, risk, retesting, ethics.
+  - `Rules-of-Engagement/` — 27 notes: authorization, scope and exclusions, test windows, allowed and prohibited activity, third parties, cloud restrictions, DoS limits, social engineering and physical authorization, data and credential handling, emergency stop, incident handling, plus seven reusable templates.
+  - `Reconnaissance/` — 28 notes: OSINT, DNS records, WHOIS, subdomains, certificate transparency, search operators, fingerprinting, cloud assets, attack surface mapping, and tool usage.
+  - `Enumeration/` — 36 notes: port states, TCP and UDP, version detection, banners, SMB, NetBIOS, LDAP, SNMP, SSH, FTP, SMTP, HTTP, databases, NFS, RPC, Windows domain, Active Directory, Linux, cloud, and tools.
+  - `Vulnerability-Analysis/` — 31 notes: CVE, CWE, CAPEC, CVSS v4.0, EPSS, CISA KEV, scanning, manual verification, prioritization, dependency and configuration weaknesses, and tools.
+  - `Exploitation/` — 35 notes: exploit theory, memory corruption and mitigations, controlled web validation, and tools.
+  - `Privilege-Escalation/` — 32 notes: Linux and Windows privilege models, misconfigurations, Active Directory, containers, detection, hardening, and tools.
+  - `Post-Exploitation/` — 22 notes: access validation, environment and trust analysis, exposure assessment, evidence, impact, cleanup, and defense.
+  - `Reporting/` — 33 notes: findings, severity, CVSS, impact, evidence, remediation, disclosure, and nine templates.
+  - `Practice-Scenarios/` — 57 notes: 45 scenarios in 12 folders plus 12 separate solution notes.
+- **Files updated:** `PROGRESS.md` from 331 NOT_STARTED rows to 331 COMPLETED rows with explicit validation labels; `LEARNING-PLAN.md` completion checklist; `ISSUES.md` with final findings; root `MEMORY.md` with series structure, verified standards, progress and known issues.
+- **Research performed:** Fetched FIRST CVSS v4.0 and CISA KEV pages directly. Verified CVSS-B/BT/BE/BTE, Attack Requirements, passive and active UI, retired Scope, split system impacts, Threat group, and Supplemental metrics. Writers additionally verified FIRST TLP v2.0, AWS and Microsoft testing policies, Nmap, Juice Shop, DVWA, Greenbone, PortSwigger Academy, enum4linux-ng, PEASS-ng and Seatbelt pages.
+- **Validation performed:** structural validation 331/331 clean (frontmatter, key-idea callouts, references with access dates, language-tagged code fences, resolving Obsidian links, Mermaid grammar, 24-section scenario order). All 327 Mermaid diagrams rendered successfully with mermaid-cli 12.2.0 (327/327, no errors). All 331 planned paths exist; 331/331 basenames are unique inside the domain. About 1,058,000 words, 2,900 fenced code blocks and 2,608 reference entries. Validation was local; no external validation agents were used.
+- **Problems found and fixed:** six notes (five in Exploitation and `Vulnerability-Classification.md`) claimed A03:2025 Injection and one claimed A07:2025 Identification and Authentication Failures; all corrected to A05:2025 Injection and A07:2025 Authentication Failures. The Reporting `Remediation-Recommendations.md` duplicated a Vulnerability-Analysis note name; renamed to `Remediation-in-Reports.md` and 13 inbound links plus the tracker row updated. Fifteen scenario notes used `### References`; converted to `## References`. Several category-name wiki links were converted to path text.
+- **Known issues:** no commands were executed on live systems; all output is illustrative and code validation is `NOT_TESTED`. Methodology notes average 1,821 words, below the word target, and some reporting templates sit just below the floor; both recorded as DEFERRED. Reference URLs were curated, and some were live-checked; CISA and NVD return HTTP 403 to automated clients.
+- **Remaining work:** spot-check version-specific commands, platform licensing and reference URLs in a lab; deepen the Methodology notes and shortest templates in a later editorial pass.
+
+---
+
 ## 2026-11-26 — Web Security series completed
 
 - **Action:** Built the complete Web Security textbook series in `07-Web-Security/` for a Computer Science undergraduate. The module was empty at the start (seven pre-existing directories and a 0-byte README); no existing notes were overwritten. Web search returned HTTP 402, so standards were verified by fetching official OWASP pages directly.

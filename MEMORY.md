@@ -52,6 +52,17 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Cross-domain material uses plain path text, not `[[...]]` links. Duplicate basenames across different domains are tolerated under the existing vault convention; names are unique inside this domain.
 - All commands and output are illustrative; no live host execution. Some notes carry repeated review appendices; see `ISSUES.md`.
 
+### Penetration Testing series structure
+
+- `08-Penetration-Testing/` is a ten-module textbook series for a Computer Science student. Module directories: `Methodology/` (30), `Rules-of-Engagement/` (27), `Reconnaissance/` (28), `Enumeration/` (36), `Vulnerability-Analysis/` (31), `Exploitation/` (35), `Privilege-Escalation/` (32), `Post-Exploitation/` (22), `Reporting/` (33), and `Practice-Scenarios/` (57 notes across 12 scenario folders and a Solutions folder). All directories pre-existed; none were created for this work.
+- Roadmap `08-Penetration-Testing/LEARNING-PLAN.md`; status `PROGRESS.md`; index `README.md`; issue ledger `ISSUES.md`.
+- Total 331 notes, about 1,058,000 words. Validation labels are explicit: code `NOT_TESTED`, reference `NOT_TESTED`, Mermaid `PASSED` where a diagram exists. All 327 Mermaid diagrams render with mermaid-cli 12.2.0. Structural validation 331/331 clean; `PROGRESS.md` shows 331/331.
+- Verified standards: CVSS v4.0 from FIRST (CVSS-B/BT/BE/BTE, Attack Requirements, passive and active UI, Scope retired, split Vulnerable and Subsequent System impact, Threat group, six Supplemental metrics); CISA KEV as the authoritative exploited-in-the-wild catalog with a daily-changing count; FIRST EPSS; OWASP Top 10 2025 and API Security Top 10 2023; NIST SP 800-115. An early writer used A03 for Injection and A07 with the old 2021 name; corrected to A05:2025 Injection and A07:2025 Authentication Failures.
+- Duplicate basename resolved: the Reporting note is `Remediation-in-Reports.md`, distinct from `Vulnerability-Analysis/Remediation-Recommendations.md`.
+- Every practical note is lab-scoped. No credential theft, malware deployment, stealth persistence, log destruction, destructive payloads, or unauthorized access instructions. Post-exploitation separates demonstrating access from expanding access.
+- Cross-domain material uses plain path text, not `[[...]]` links. Duplicates across domains are tolerated; names are unique inside this domain.
+- Methodology notes are short (average 1,821 words) and some reporting templates sit just below the word floor; recorded as DEFERRED.
+
 ### Network Security series structure
 
 - `03-Network-Security/` is a four-module theory series plus a practical lab module, written for a Computer Science undergraduate with basic networking and programming.
@@ -123,6 +134,7 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-25: `05-Linux-and-Ethical-Hacking-Tools/` series completed. 655 notes across nine directories. Structural validation 655/655 clean. All 433 Mermaid diagrams render successfully with mermaid-cli. The 7 missing Aircrack-ng notes and 1 missing IP range discovery note were written manually after the provider limit stopped the remaining writers. `ISSUES.md` records 17 issue classes (8 fixed, 6 false positives, 2 deferred). PROGRESS.md shows 655/655.
 - 2026-11-25: `06-Operating-System-Security/` series completed. 344 notes across six theory modules and seven lab categories (59 labs), about 827,000 words. Structural validation 344/344 clean; all 336 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 344/344. Four broken wiki links and one duplicate basename were fixed locally. All validation was local; no external validation agents were used.
 - 2026-11-26: `07-Web-Security/` series completed. 470 notes across six theory modules and twelve lab categories (72 labs), about 1,383,000 words. Structural validation 470/470 clean; all 490 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 470/470. OWASP 2025 and API Top 10 2023 were verified from official sources. Four broken links and one duplicate lab basename were fixed locally. Validation was local; no external validation agents were used.
+- 2026-11-26: `08-Penetration-Testing/` series completed. 331 notes across ten modules, about 1,058,000 words, including seven ROE templates, nine reporting templates, 45 scenarios and 12 solution notes. Structural validation 331/331 clean; all 327 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 331/331. CVSS v4.0 and CISA KEV were verified from official sources. A wrong 2025 category name set, a duplicate basename, and 15 reference headings were fixed locally. Validation was local; no external validation agents were used.
 
 ---
 
@@ -142,3 +154,4 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Operating System Security Windows chapter averages 1,537 words and labs average 2,026 words; both are below the aspirational depth targets. Content is complete and the shortfall is recorded as DEFERRED in that domain's `ISSUES.md`.
 - Web Security notes contain no live command output; all examples are illustrative. Framework and browser behaviour changes often; check Django, Express, Node, argon2, ZAP and third-party cookie details on target systems.
 - Some Web Security notes carry a repeated review appendix added to reach the word floor. The technical sections are complete; the repetition is recorded as DEFERRED in that domain's `ISSUES.md`.
+- Penetration Testing notes contain no live command output; every example is `NOT_TESTED`. Version-specific tool flags, platform licensing and reference URLs need checking on target systems. Methodology notes fall below the word target; recorded as DEFERRED in that domain's `ISSUES.md`.
