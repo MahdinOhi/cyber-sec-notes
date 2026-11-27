@@ -4,6 +4,31 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-27 — Identity and Access Management series completed
+
+- **Action:** Built the complete IAM textbook in `11-Identity-and-Access-Management/`. The module was empty at the start (11 directories, 0-byte README). No existing note was overwritten.
+- **Files created:** 494 substantive notes plus `LEARNING-PLAN.md`, `PROGRESS.md`, `README.md`, and `ISSUES.md`.
+  - `IAM-Fundamentals/` — 39 notes: identity types, enterprise IAM architecture, PDP/PEP, JML, governance, machine identity, Zero Trust, and 3 labs.
+  - `Authentication/` — 38 notes: factors, password hashing, public-key and certificate auth, WebAuthn Level 3 passkeys, authentication attacks, and 4 labs.
+  - `Authorization/` — 35 notes: access decision flow, DAC/MAC/RBAC/ABAC/ReBAC/capabilities, broken access control, secure engineering, and 4 labs.
+  - `MFA/` — 35 notes: factor independence, all MFA methods, TOTP/HOTP internals, attacks, Django/Flask implementation, and 4 labs.
+  - `OAuth2/` — 46 notes: roles, endpoints, grants, PKCE, RFC 9700 security, sender-constrained tokens, protected APIs, and 4 labs.
+  - `OpenID-Connect/` — 43 notes: ID tokens, discovery, JWKS, flows, validation, logout, and 4 labs.
+  - `Privileged-Access-Management/` — 46 notes: vaults, rotation, session recording, JIT/JEA, privileged attacks, sudo and Windows admin, and 4 labs.
+  - `RBAC-ABAC/` — 36 notes: core/hierarchical/constrained RBAC, ABAC attributes, XACML, policies, evaluators, and 4 labs.
+  - `SAML/` — 46 notes: assertions, bindings, Web Browser SSO, signature wrapping, validation steps, local IdP/SP lab workflow, and 4 labs.
+  - `SSO/` — 39 notes: architecture, protocol comparison, session boundaries, IdP compromise, multi-app lab, and 3 labs.
+  - `Active-Directory/` — 69 notes: forest architecture, LDAP, Kerberos message flows, NTLM, Group Policy, AD security, attack mechanisms, and 7 labs.
+  - `Integration/` — 22 notes: 19 cross-topic links, master IAM architecture, end-to-end identity flow, and protocol/product distinction.
+- **Files updated:** `PROGRESS.md` from 494 NOT_STARTED rows to 494 COMPLETED rows with validation labels; `LEARNING-PLAN.md` completion checklist; `ISSUES.md` with 15 entries; root `MEMORY.md` with series structure, verified specifications, and known issues.
+- **Research performed:** Fetched RFC 9700 (OAuth 2.0 Security BCP, January 2025), W3C WebAuthn Level 3 Recommendation (25 August 2026), NIST SP 800-63-4, OpenID Connect Core/Discovery/Logout specifications, OASIS SAML 2.0, and Microsoft Learn pages. Writers verified MITRE ATT&CK technique IDs and OASIS SAML schemas live. Web search returned HTTP 402, so direct page fetches were used.
+- **Validation performed:** structural validation 494/494 clean; 494/494 planned paths exist; 494/494 unique basenames; all 517 Mermaid diagrams rendered successfully with mermaid-cli 12.2.0; 494/494 tracker rows COMPLETED; all 45 labs verified for the 19-section contract; 9/9 plan criteria checked. About 1,647,000 words, 4,138 code blocks and 3,397 reference entries. Validation was local; no external validation agents were used.
+- **Problems found and fixed:** three wrongly pathed SSO lab wiki links, markdown bold in two SAML notes, and a state diagram with label-first transitions in Integration note 01. Word-count shortfalls in IAM Fundamentals, Authorization and SSO note 30 were recorded as DEFERRED. ISO edition numbers and RFC 8693 remain flagged for manual verification.
+- **Known issues:** no code was executed; all output is illustrative and code validation is `NOT_TESTED`. No plaintext credentials, tokens, MFA secrets, or recovery codes appear. OAuth 2.0 is never described alone as authentication. Implicit grant and ROPC are marked as legacy.
+- **Remaining work:** verify ISO edition numbers and RFC 8693; check vendor-specific CLI flags, provider UI steps, and Windows event IDs in a lab; deepen the short IAM Fundamentals and Authorization notes.
+
+---
+
 ## 2026-11-27 — Security Standards and Frameworks series completed
 
 - **Action:** Built the complete standards and compliance textbook in `12-Security-Standards-and-Frameworks/`. The module was empty at the start (eight directories, 0-byte README). No existing note was overwritten.
