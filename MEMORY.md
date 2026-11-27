@@ -73,6 +73,16 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Evidence integrity is a core rule: preserve originals, analyze verified working copies, record hashes, tools, versions, timezones and transfers. Separate observation, interpretation and assumption. A matching hash supports integrity but does not prove authenticity.
 - All commands and code are illustrative and `NOT_TESTED`. Log Analysis has several short notes and labs below the word target; recorded as DEFERRED.
 
+### Security Standards and Frameworks series structure
+
+- `12-Security-Standards-and-Frameworks/` is an eight-category beginner-to-advanced textbook. The module was empty at the start (eight pre-existing directories and a 0-byte README). Categories: `CIS-Controls/` (39), `ISO-27001/` (44), `MITRE-ATT-CK/` (40), `NIST/` (44), `OWASP/` (47), `PCI-DSS/` (40), `Security-Compliance/` (53), `SOC2/` (32). 34 labs and 15 cross-framework mapping notes under `Security-Compliance/Cross-Framework-Mapping/`.
+- Roadmap `12-Security-Standards-and-Frameworks/LEARNING-PLAN.md`; status `PROGRESS.md`; index `README.md`; issue ledger `ISSUES.md`.
+- Total 339 notes, about 1,084,000 words, 2,436 fenced code blocks and 2,073 reference entries. All 363 Mermaid diagrams render with mermaid-cli 12.2.0. Structural validation 339/339 clean; `PROGRESS.md` shows 339/339.
+- Verified versions from official sources on 2026-11-27: CIS Controls v8.1; MITRE ATT&CK v20.1 (15 Enterprise tactics, not 14); NIST CSF 2.0; PCI DSS v4.0.1; OWASP Top 10 2025; OWASP API Security Top 10 2023. NIST publication status verified from CSRC, including SP 800-61 Rev.3, SP 800-63-4 and SP 800-171 Rev.3. ISO (`iso.org` 403) and AICPA (article 404) could not be verified directly; all edition and TSC revision claims are flagged for manual verification.
+- Copyright rule: do not reproduce full ISO, PCI or AICPA standard text. Explain requirements in original words and cite official public summaries.
+- Mapping notes label analytical interpretations explicitly. No partial mapping is presented as equivalence.
+- CIS inventory filenames use some legacy control labels; each affected note carries an explicit naming note and cross-links. ISO and CIS notes fall below the word target; recorded as DEFERRED.
+
 ### OSINT and Information Gathering series structure
 
 - `16-OSINT-and-Information-Gathering/` is a ten-module beginner-to-intermediate textbook. The directory did not exist in the vault at the start; it was created from the supplied structure with ten module directories and ten `Labs/` subdirectories. No existing work was overwritten.
@@ -158,6 +168,7 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-27: `09-Digital-Forensics/` series completed. 436 notes across ten modules, about 1,492,000 words, including 60 labs and seven chain-of-custody templates. Structural validation 436/436 clean; all 397 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 436/436. NIST standards status and Volatility 3 plugin names were verified from official sources. A duplicate basename and a skipped `Journaling.md` note were fixed locally. Validation was local; no external validation agents were used.
 - 2026-11-27: `09-Digital-Forensics/` gap-filling pass. Added 16 new notes (BLAKE2/BLAKE3, Guymager, ewf-tools, AVML/DumpIt, Arkime, DoH/DoT, virtual disks, swap, NTFS Secure/Recycle Bin, NTFS data runs/reparse points, Time Machine, OSAC/INTERPOL, hash/timeline/metadata utilities, evidence classification) and upgraded all 60 labs from 26 to 31 H2 sections. No existing note was overwritten. Revalidation 436/436 clean, 397/397 diagrams.
 - 2026-11-27: `16-OSINT-and-Information-Gathering/` series completed. The directory was absent and was created from the supplied structure. 234 notes across ten modules, about 658,000 words, including 35 labs. Structural validation 234/234 clean; all 215 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 234/234. Validation was local; no external validation agents were used.
+- 2026-11-27: `12-Security-Standards-and-Frameworks/` series completed. 339 notes across eight categories, about 1,084,000 words, including 34 labs and 15 cross-framework mapping notes. Structural validation 339/339 clean; all 363 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 339/339. Versions were verified from official sources where accessible; ISO and AICPA remain flagged for manual verification. Validation was local; no external validation agents were used.
 
 ---
 
@@ -180,3 +191,4 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Penetration Testing notes contain no live command output; every example is `NOT_TESTED`. Version-specific tool flags, platform licensing and reference URLs need checking on target systems. Methodology notes fall below the word target; recorded as DEFERRED in that domain's `ISSUES.md`.
 - Digital Forensics notes contain no live command output and no dataset was executed. All examples are `NOT_TESTED`. Verify tool versions, dataset licenses and evidence-integrity procedures in a lab before case use. Several Log Analysis notes and labs fall below the word target; recorded as DEFERRED.
 - OSINT notes contain no live query results; every example is `NOT_TESTED`. Search operators, tool flags, API limits and provider features change often. Verify against official documentation before relying on an example. Privacy and authorization limits must be respected.
+- Security Standards notes contain no executed scripts and no certification claims. Framework versions and NIST publication status were verified where official pages were reachable. ISO and AICPA edition claims need manual verification. Requirement sub-numbers, testing procedure IDs and acquirer-specific rules were deliberately not asserted.

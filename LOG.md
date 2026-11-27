@@ -4,6 +4,27 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-27 — Security Standards and Frameworks series completed
+
+- **Action:** Built the complete standards and compliance textbook in `12-Security-Standards-and-Frameworks/`. The module was empty at the start (eight directories, 0-byte README). No existing note was overwritten.
+- **Files created:** 339 substantive notes plus `LEARNING-PLAN.md`, `PROGRESS.md`, `README.md`, and `ISSUES.md`.
+  - `CIS-Controls/` — 39 notes: v8.1 architecture, Safeguards, Implementation Groups, all 18 Controls, CIS Benchmarks, hardening and 5 labs.
+  - `ISO-27001/` — 44 notes: ISO/IEC standardization, ISMS, clauses 4–10, Annex A themes A.5–A.18, risk treatment, SoA, audit, certification and 5 labs.
+  - `MITRE-ATT-CK/` — 40 notes: v20.1 matrices, all 15 Enterprise tactics, technique identifiers, STIX/TAXII, detection engineering, Sigma, Navigator, STIX parsing and 4 labs.
+  - `NIST/` — 44 notes: CSF 2.0 functions, Profiles and Tiers, RMF, SP 800-53/53A/53B, SP 800-30/37/61/63/86/115/137/171/207/218, FIPS 199/200, gap assessments and 4 labs.
+  - `OWASP/` — 47 notes: Top 10 2025, API Security Top 10 2023, ASVS, WSTG, Cheat Sheet Series, SAMM, Dependency-Check, ZAP, Juice Shop, WebGoat, Threat Dragon, MASVS, secure code and 4 labs.
+  - `PCI-DSS/` — 40 notes: v4.0.1 architecture, scope, Requirements 1–12, CDE, segmentation, validation, SAQ/ROC/AOC, QSA/ASV and 4 labs.
+  - `Security-Compliance/` — 53 notes: governance, policy templates, risk registers, audit evidence, continuous monitoring, a fictional case study, 15 cross-framework mappings including the master matrix, and 4 labs.
+  - `SOC2/` — 32 notes: SOC 1/2/3, Trust Services Criteria, Type I and II, readiness, evidence, limitations and 4 labs.
+- **Files updated:** `PROGRESS.md` from 339 NOT_STARTED rows to 339 COMPLETED rows with validation labels; `LEARNING-PLAN.md` completion checklist; `ISSUES.md` with 18 entries; root `MEMORY.md` with series structure, verified versions, copyright rule and known issues.
+- **Research performed:** Fetched official CIS Controls v8.1, MITRE ATT&CK version history, NIST CSF 2.0, PCI SSC document library, and OWASP pages. NIST CSRC pages were used to verify publication revisions: SP 800-61 Rev.3, SP 800-63-4, SP 800-171 Rev.3, SP 800-53 Rev.5 Release 5.2.0, SP 800-53A Rev.5. Writers verified ATT&CK technique IDs against the official STIX bundle and OWASP project versions from official project pages. `iso.org` returned HTTP 403 and AICPA article paths returned 404, so ISO edition and TSC revision claims were not asserted.
+- **Validation performed:** structural validation 339/339 clean; 339/339 planned paths exist; 339/339 unique basenames; all 363 Mermaid diagrams rendered with mermaid-cli 12.2.0; 339/339 tracker rows COMPLETED; all 34 labs verified to contain the 19 required sections; 9/9 plan criteria checked. About 1,084,000 words, 2,436 code blocks and 2,073 reference entries. Validation was local; no external validation agents were used.
+- **Problems found and fixed:** the original plan said 14 Enterprise ATT&CK tactics but v20.1 has 15; the plan and notes were corrected. Duplicate `Risk-Register-Lab.md` basename resolved by renaming the compliance lab. Writers flagged CIS inventory filenames that use legacy control labels; explicit naming notes and cross-links were added and the issue recorded. A03 OWASP source inconsistency, ISO/AICPA access failures and word-count shortfalls were recorded in `ISSUES.md`.
+- **Known issues:** no commands or scripts were executed; all output is illustrative and code is `NOT_TESTED`. CIS and ISO notes fall below the word target. ISO edition, AICPA TSC revision, requirement sub-numbers, testing procedure IDs and acquirer-specific rules were deliberately not asserted.
+- **Remaining work:** manually verify ISO and AICPA version claims; deepen short CIS and ISO notes; confirm acquirer-specific PCI rules and brand thresholds before field use.
+
+---
+
 ## 2026-11-27 — OSINT and Information Gathering series completed
 
 - **Action:** Built a beginner-to-intermediate OSINT textbook in `16-OSINT-and-Information-Gathering/`. The directory did not exist in the vault. It was created from the supplied structure with ten module directories and ten `Labs/` subdirectories before writing. No existing note was overwritten.
