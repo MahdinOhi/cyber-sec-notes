@@ -73,6 +73,16 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Evidence integrity is a core rule: preserve originals, analyze verified working copies, record hashes, tools, versions, timezones and transfers. Separate observation, interpretation and assumption. A matching hash supports integrity but does not prove authenticity.
 - All commands and code are illustrative and `NOT_TESTED`. Log Analysis has several short notes and labs below the word target; recorded as DEFERRED.
 
+### OSINT and Information Gathering series structure
+
+- `16-OSINT-and-Information-Gathering/` is a ten-module beginner-to-intermediate textbook. The directory did not exist in the vault at the start; it was created from the supplied structure with ten module directories and ten `Labs/` subdirectories. No existing work was overwritten.
+- Module directories: `01-OSINT-Fundamentals/` (27), `02-Google-Dorking/` (28), `03-Search-Engine-OSINT/` (21), `04-Domain-and-Website-OSINT/` (32), `05-IP-and-Network-OSINT/` (27), `06-Social-Media-OSINT/` (18), `07-Email-and-Username-OSINT/` (17), `08-Image-and-Metadata-OSINT/` (24), `09-OSINT-Tools/` (17), `10-Reporting-and-Operational-Security/` (23). 35 labs total.
+- Roadmap `16-OSINT-and-Information-Gathering/LEARNING-PLAN.md`; status `PROGRESS.md`; index `README.md`; issue ledger `ISSUES.md`.
+- Total 234 notes, about 658,000 words, 2,300 fenced code blocks and 1,876 reference entries. Every lab has 14 required H2 sections in exact order. All 215 Mermaid diagrams render with mermaid-cli 12.2.0. Structural validation 234/234 clean; `PROGRESS.md` shows 234/234.
+- Rules baked into every note: use public, synthetic, owned or authorized material only; no doxxing, stalking, harassment, impersonation, credential collection or private-data collection; respect rate limits and service terms. Separate observed facts, source claims, corroborated findings, assessments and assumptions. A reputation flag or geolocation result is an indicator, not proof.
+- No commands or Python were executed on live services; all output is illustrative and code is `NOT_TESTED`. Several IP and reporting notes fall below the word target; tool notes are tool-length. Recorded as DEFERRED in `ISSUES.md`.
+- A writer overwrote the shared `validate-osint.ps1` with a hardcoded script. The generic validator was restored under a unique name and used for final validation.
+
 ### Network Security series structure
 
 - `03-Network-Security/` is a four-module theory series plus a practical lab module, written for a Computer Science undergraduate with basic networking and programming.
@@ -147,6 +157,7 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-26: `08-Penetration-Testing/` series completed. 331 notes across ten modules, about 1,058,000 words, including seven ROE templates, nine reporting templates, 45 scenarios and 12 solution notes. Structural validation 331/331 clean; all 327 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 331/331. CVSS v4.0 and CISA KEV were verified from official sources. A wrong 2025 category name set, a duplicate basename, and 15 reference headings were fixed locally. Validation was local; no external validation agents were used.
 - 2026-11-27: `09-Digital-Forensics/` series completed. 436 notes across ten modules, about 1,492,000 words, including 60 labs and seven chain-of-custody templates. Structural validation 436/436 clean; all 397 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 436/436. NIST standards status and Volatility 3 plugin names were verified from official sources. A duplicate basename and a skipped `Journaling.md` note were fixed locally. Validation was local; no external validation agents were used.
 - 2026-11-27: `09-Digital-Forensics/` gap-filling pass. Added 16 new notes (BLAKE2/BLAKE3, Guymager, ewf-tools, AVML/DumpIt, Arkime, DoH/DoT, virtual disks, swap, NTFS Secure/Recycle Bin, NTFS data runs/reparse points, Time Machine, OSAC/INTERPOL, hash/timeline/metadata utilities, evidence classification) and upgraded all 60 labs from 26 to 31 H2 sections. No existing note was overwritten. Revalidation 436/436 clean, 397/397 diagrams.
+- 2026-11-27: `16-OSINT-and-Information-Gathering/` series completed. The directory was absent and was created from the supplied structure. 234 notes across ten modules, about 658,000 words, including 35 labs. Structural validation 234/234 clean; all 215 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 234/234. Validation was local; no external validation agents were used.
 
 ---
 
@@ -168,3 +179,4 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Some Web Security notes carry a repeated review appendix added to reach the word floor. The technical sections are complete; the repetition is recorded as DEFERRED in that domain's `ISSUES.md`.
 - Penetration Testing notes contain no live command output; every example is `NOT_TESTED`. Version-specific tool flags, platform licensing and reference URLs need checking on target systems. Methodology notes fall below the word target; recorded as DEFERRED in that domain's `ISSUES.md`.
 - Digital Forensics notes contain no live command output and no dataset was executed. All examples are `NOT_TESTED`. Verify tool versions, dataset licenses and evidence-integrity procedures in a lab before case use. Several Log Analysis notes and labs fall below the word target; recorded as DEFERRED.
+- OSINT notes contain no live query results; every example is `NOT_TESTED`. Search operators, tool flags, API limits and provider features change often. Verify against official documentation before relying on an example. Privacy and authorization limits must be respected.

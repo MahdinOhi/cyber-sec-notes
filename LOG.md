@@ -4,6 +4,29 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-27 — OSINT and Information Gathering series completed
+
+- **Action:** Built a beginner-to-intermediate OSINT textbook in `16-OSINT-and-Information-Gathering/`. The directory did not exist in the vault. It was created from the supplied structure with ten module directories and ten `Labs/` subdirectories before writing. No existing note was overwritten.
+- **Files created:** 234 substantive notes plus `LEARNING-PLAN.md`, `PROGRESS.md`, `README.md`, and `ISSUES.md`.
+  - `01-OSINT-Fundamentals/` — 27 notes: principles, lifecycle, requirements, source reliability, verification, correlation, ethics, privacy and OPSEC, plus 3 labs.
+  - `02-Google-Dorking/` — 28 notes: exact phrase, exclusion, OR, wildcards, grouping, date and language filters; site, filetype/ext, intitle, inurl, intext, before/after, related and cache operators; combinations, indexing, false positives, refinement and defensive self-audit, plus 4 labs.
+  - `03-Search-Engine-OSINT/` — 21 notes: Google, Bing, DuckDuckGo, Internet Archive, specialized engines, news, academic, cached and archived content, verification, indexing differences, bias, plus 3 labs.
+  - `04-Domain-and-Website-OSINT/` — 32 notes: WHOIS, RDAP, DNS records, DNSSEC, subdomains, Certificate Transparency, TLS, web archives and metadata, plus the `whois`, `dig`, `nslookup`, `host`, `curl`, `openssl` commands, plus 4 labs.
+  - `05-IP-and-Network-OSINT/` — 27 notes: IPv4/IPv6, ownership, ASNs, BGP, geolocation, passive DNS, reputation, RIRs and public threat sources, plus 4 labs.
+  - `06-Social-Media-OSINT/` — 18 notes: public profiles, search, hashtags, post verification, authenticity, timelines, fake accounts, impersonation, misinformation, platform terms and ethics, plus 3 labs.
+  - `07-Email-and-Username-OSINT/` — 17 notes: address structure, MX, SPF, DKIM, DMARC, exposure checks, username reuse, enumeration risks and privacy, plus 3 labs.
+  - `08-Image-and-Metadata-OSINT/` — 24 notes: EXIF, IPTC, XMP, GPS, timestamps, removal, reverse search, authenticity, manipulation, landmarks and visual verification, plus 4 labs.
+  - `09-OSINT-Tools/` — 17 notes: theHarvester, Amass, SpiderFoot, Maltego, Recon-ng, ExifTool, Sherlock, Shodan, Censys, WHOIS/RDAP and DNS utilities, plus 4 labs.
+  - `10-Reporting-and-Operational-Security/` — 23 notes: planning, source records, evidence, hashing, confidence, corroboration, timelines, findings, limitations, report writing, a reusable template, browser isolation, account separation and metadata leakage, plus 3 labs.
+- **Files updated:** `PROGRESS.md` from 234 NOT_STARTED rows to 234 COMPLETED rows; `LEARNING-PLAN.md` completion checklist; `ISSUES.md` with 12 entries; root `MEMORY.md` with series structure, standards status, progress and known issues.
+- **Research performed:** Writers consulted official Google Search Central, IETF RFCs (1035, 7484, 3912, 7208, 7489, 6238-family email auth records), ICANN, RIPE NCC, ARIN, APNIC, Certificate Transparency, ExifTool, CIPA EXIF, IPTC, Adobe XMP, and official tool documentation for theHarvester, Amass, SpiderFoot, Maltego, Sherlock, Censys and Shodan. Web search returned HTTP 402, so direct page fetches were used where needed.
+- **Validation performed:** structural validation 234/234 clean; 234/234 planned paths exist; 234/234 unique basenames; all 215 Mermaid diagrams rendered successfully with mermaid-cli 12.2.0; 234/234 tracker rows COMPLETED; all 35 labs verified to contain the 14 required sections; 10/10 plan criteria checked. About 658,000 words, 2,300 code blocks and 1,876 reference entries. Validation was local; no external validation agents were used.
+- **Problems found and fixed:** a writer overwrote the shared `validate-osint.ps1` with a hardcoded file list; a uniquely named generic validator was restored and used for final validation. One out-of-domain wiki link was converted to path text during writing.
+- **Known issues:** no commands or Python were executed on live services; all output is illustrative and code is `NOT_TESTED`. Several IP, reporting and tool notes fall below the 3000-word target and are recorded as DEFERRED. Tool maintenance status, API limits and time-sensitive provider features need rechecking.
+- **Remaining work:** spot-check tool flags and provider features in a lab; deepen the short IP and reporting notes in a later editorial pass.
+
+---
+
 ## 2026-11-27 — Digital Forensics gap-filling pass
 
 - **Action:** Reviewed the completed `09-Digital-Forensics/` module against the expanded learning objectives. No existing note was overwritten or deleted. Added only topics that were absent and upgraded the lab contract.
