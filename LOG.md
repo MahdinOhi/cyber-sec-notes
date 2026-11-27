@@ -4,6 +4,27 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-28 — References and Resources series completed
+
+- **Action:** Built a curated cybersecurity reference library in `15-References-and-Resources/`. The module was empty at the start (seven directories, 0-byte README). No existing note was overwritten.
+- **Files created:** 280 substantive notes plus `LEARNING-PLAN.md`, `PROGRESS.md`, `README.md`, and `ISSUES.md`.
+  - `Books/` — 37 notes: curated books by topic and six study guides.
+  - `Cheat-Sheets/` — 82 notes: networking, Linux, Windows, security tools, web, crypto, IAM, programming, forensics, and eight safe automation scripts.
+  - `Courses/` — 25 notes: free, paid, subscription, and audit-only courses plus six learning guides.
+  - `Documentation/` — 52 notes: official documentation sources, 16 RFC notes, a four-script automation set, and indexes.
+  - `Research-Papers/` — 25 notes: 12 paper summaries, eight research templates, and four metadata scripts.
+  - `Useful-Links/` — 31 notes: organizations, advisories, threat intelligence, datasets, labs, and three resource-management scripts.
+  - `Websites/` — 25 notes: technical website directory and four detailed reviews.
+  - Root — `00-Master-Resource-Index.md`, `Resource-to-Module-Mapping.md`, and `Resource-Quality-Framework.md`.
+- **Files updated:** `PROGRESS.md` from 280 NOT_STARTED rows to 280 COMPLETED rows with verification labels; `LEARNING-PLAN.md` completion checklist; `ISSUES.md` with 14 entries; root `MEMORY.md` with series structure, verification summary, and known issues.
+- **Research performed:** Verified all 16 RFC info pages from the RFC Editor. Confirmed RFC 9846 obsoletes RFC 8446 for TLS 1.3, RFC 9700 is BCP 240, RFC 793 is obsoleted by RFC 9293, and RFC 9110 is STD 97. Verified 17 of 18 course URLs, 19 of 20 website URLs, 27 of 31 useful-link resources, 11 of 12 research papers through Crossref or arXiv, and 14 book publisher pages. Web search returned HTTP 402 throughout, so direct page fetches were used.
+- **Validation performed:** structural validation 280/280 clean; 280/280 planned paths exist; 280/280 unique basenames; 280/280 tracker rows COMPLETED; 9/9 plan criteria checked. About 637,000 words and 921 reference links. Several Mermaid sets rendered with mermaid-cli 12.2.0. Validation was local; no external validation agents were used.
+- **Problems found and fixed:** a writer overwrote the shared `validate-refs.ps1` with a hardcoded script; a uniquely named generic validator was restored. A course index used backslashes inside 18 wiki links; these were normalized. Three Useful-Links notes lacked a `## References` section; these were added.
+- **Known issues:** no script was executed; all are `NOT_TESTED`. Many resources are `UNVERIFIED` because publisher or provider pages returned HTTP 403, 404, 504, or timed out. ACM, freeCodeCamp, CISA blog, and the StackGuard paper are specifically flagged. Verification reflects checks on 2026-11-27 and must be repeated before reliance.
+- **Remaining work:** recheck unverified URLs and book metadata in a browser; confirm prices and access models before any purchase; deepen resources whose publisher pages become available.
+
+---
+
 ## 2026-11-27 — Identity and Access Management series completed
 
 - **Action:** Built the complete IAM textbook in `11-Identity-and-Access-Management/`. The module was empty at the start (11 directories, 0-byte README). No existing note was overwritten.
