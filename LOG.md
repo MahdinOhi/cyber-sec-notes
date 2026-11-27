@@ -4,6 +4,49 @@ Reverse chronological record of meaningful actions performed by agents in this v
 
 ---
 
+## 2026-11-27 — Digital Forensics gap-filling pass
+
+- **Action:** Reviewed the completed `09-Digital-Forensics/` module against the expanded learning objectives. No existing note was overwritten or deleted. Added only topics that were absent and upgraded the lab contract.
+- **Files created:** 16 notes across seven modules.
+  - `Chain-of-Custody/BLAKE2-and-BLAKE3.md`.
+  - `Forensics-Fundamentals/NIST-OSAC-and-INTERPOL-Guidance.md`.
+  - `Evidence-Collection/Evidence-Classification.md`.
+  - `Disk-Forensics/Guymager.md` and `Disk-Forensics/ewf-tools.md`.
+  - `File-System-Analysis/Virtual-Disk-Formats.md`, `Swap-Space.md`, `NTFS-Secure-and-Recycle-Bin.md`, `NTFS-Data-Runs-and-Reparse-Points.md`, `Time-Machine-Artifacts.md`.
+  - `Memory-Forensics/AVML-and-DumpIt.md`.
+  - `Network-Forensics/Arkime.md` and `DNS-over-HTTPS-and-DNS-over-TLS.md`.
+  - `Forensics-Tools/Hash-Utilities.md`, `Timeline-Utilities.md`, `Metadata-Parsers.md`.
+- **Files updated:** all 60 lab notes received five missing H2 sections with category-specific text: `## Objective`, `## Prerequisites`, `## Safety Requirements`, `## Verification`, and `## Troubleshooting`. `LEARNING-PLAN.md` and `README.md` counts changed from 420 to 436 and the lab contract from 26 to 31 sections. `ISSUES.md` records the gap-filling results. Root `MEMORY.md` updated with the new totals and pass record.
+- **Research performed:** Verified GNU coreutils hash utilities, Microsoft `Get-FileHash`, ExifTool, Guymager manuals, libewf manuals, AVML repository, Arkime documentation, RFC 8484 and RFC 7858, NIST OSAC, Python `hashlib` BLAKE2 parameters, BLAKE3 README, and QEMU disk image formats. DumpIt, Guymager upstream, INTERPOL and ENFSI pages could not be verified and are labelled as such in the notes.
+- **Validation performed:** structural validation 436/436 clean; 436 planned paths exist; 436/436 unique basenames; all 397 Mermaid diagrams rendered with mermaid-cli 12.2.0; all 60 labs verified to contain the 31 required sections; all 436 tracker rows COMPLETED. About 1,492,000 words, 4,336 code blocks and 3,349 reference entries.
+- **Known issues:** no commands were executed; all new examples are `NOT_TESTED`. Several new tool notes rely on official pages that were fetched, but a few upstream facts remain unverified and are labelled. All output is illustrative.
+- **Remaining work:** spot-check new tool commands and unverified upstream facts in a lab; deepen the short Log Analysis notes and labs noted in `ISSUES.md`.
+
+---
+
+## 2026-11-27 — Digital Forensics series completed
+
+- **Action:** Built the complete Digital Forensics textbook series in `09-Digital-Forensics/` for a Computer Science student. The module was empty at the start (ten pre-existing directories and a 0-byte README); no existing notes were overwritten. Research used direct official page fetches because web search returned HTTP 402.
+- **Files created:** 420 substantive notes plus `LEARNING-PLAN.md`, `PROGRESS.md`, `README.md`, and `ISSUES.md`.
+  - `Forensics-Fundamentals/` — 29 notes: evidence qualities, scientific method, hypothesis development, lifecycle, ethics, and 4 labs.
+  - `Chain-of-Custody/` — 32 notes: identifiers, hashing, transfers, storage, audit trails, custody failures, 7 reusable templates, and 5 labs.
+  - `Evidence-Collection/` — 32 notes: order of volatility, live and dead acquisition, write blockers, verification, contamination, and 6 labs.
+  - `Disk-Forensics/` — 40 notes: HDD and SSD architecture, MBR, GPT, images, carving, TRIM, encryption, and 7 labs.
+  - `File-System-Analysis/` — 57 notes: FAT, exFAT, NTFS, ReFS, ext2/3/4, XFS, Btrfs, HFS+, APFS, ISO 9660, UDF, network file systems, deep NTFS/ext4/APFS internals, and 7 labs.
+  - `Memory-Forensics/` — 48 notes: memory architecture, artifacts, Volatility 3, and 7 labs.
+  - `Network-Forensics/` — 44 notes: captures, protocol analysis, session reconstruction, tools, and 6 labs.
+  - `Log-Analysis/` — 36 notes: Linux and Windows logs, Sysmon, auditd, correlation, and 6 labs.
+  - `Mobile-Forensics/` — 52 notes: Android and iOS architecture, artifacts, backups, limits, and 6 labs.
+  - `Forensics-Tools/` — 50 notes: disk, memory, network, log, mobile and file-analysis tool references, plus 6 comparison labs.
+- **Files updated:** `PROGRESS.md` from 420 NOT_STARTED rows to 420 COMPLETED rows with validation labels; `LEARNING-PLAN.md` completion checklist; `ISSUES.md` with final findings; root `MEMORY.md` with series structure, standards status, progress and known issues.
+- **Research performed:** Fetched NIST SP 800-86 (August 2006), NIST SP 800-101 Rev. 1 (May 2014) and Volatility 3 documentation directly. Writers additionally verified RFC 3227, ISO/IEC 27037, FIPS 180-4 and 202, Windows event IDs, SQLite WAL behavior, Apple Platform Security, ALEAPP/iLEAPP, hashdeep, Chainsaw, EvtxECmd, and tool maintenance status for Rekall and Andriller.
+- **Validation performed:** structural validation 420/420 clean (frontmatter, key-idea callouts, references with access dates, language-tagged code fences, resolving Obsidian links, Mermaid grammar, 26-section lab order). All 378 Mermaid diagrams rendered successfully with mermaid-cli 12.2.0 (378/378, no errors). All 420 planned paths exist; 420/420 basenames unique inside the domain. About 1,420,000 words, 4,112 fenced code blocks and 3,192 reference entries. Validation was local; no external validation agents were used.
+- **Problems found and fixed:** `Journaling.md` was skipped at a writer boundary and written centrally with ext4 JBD2 and NTFS `$LogFile` internals. Duplicate `Memory-Acquisition.md` basename resolved by renaming the memory note to `Memory-Acquisition-Workflow.md` and updating 10 inbound links and the tracker row. Several category-name wiki links were corrected to path text during writing.
+- **Known issues:** no commands were executed on live systems or evidence; all output is illustrative and code validation is `NOT_TESTED`. Several Log Analysis notes and labs, and a few Memory and File-System notes, fall below the word target; recorded as DEFERRED. Dataset licenses and vendor tool specifics need lab verification. Some vendor pages return non-2xx to automated clients.
+- **Remaining work:** spot-check tool versions, dataset licenses and evidence-integrity procedures in a lab; deepen the short Log Analysis notes and labs in a later editorial pass.
+
+---
+
 ## 2026-11-26 — Penetration Testing series completed
 
 - **Action:** Built the complete Penetration Testing textbook series in `08-Penetration-Testing/` for a Computer Science student. The module was empty at the start (ten pre-existing directories and a 0-byte README); no existing notes were overwritten. Research used direct official page fetches because web search returned HTTP 402.

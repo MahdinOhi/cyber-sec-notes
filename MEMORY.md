@@ -63,6 +63,16 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Cross-domain material uses plain path text, not `[[...]]` links. Duplicates across domains are tolerated; names are unique inside this domain.
 - Methodology notes are short (average 1,821 words) and some reporting templates sit just below the word floor; recorded as DEFERRED.
 
+### Digital Forensics series structure
+
+- `09-Digital-Forensics/` is a ten-module textbook series for a Computer Science student. Module directories: `Forensics-Fundamentals/` (29), `Chain-of-Custody/` (32), `Evidence-Collection/` (32), `Disk-Forensics/` (40), `File-System-Analysis/` (57), `Memory-Forensics/` (48), `Network-Forensics/` (44), `Log-Analysis/` (36), `Mobile-Forensics/` (52), and `Forensics-Tools/` (50). Each category contains a `Labs/` subfolder; 60 labs total. All top-level directories pre-existed.
+- Roadmap `09-Digital-Forensics/LEARNING-PLAN.md`; status `PROGRESS.md`; index `README.md`; issue ledger `ISSUES.md`.
+- Total 436 notes, about 1,492,000 words, 4,336 fenced code blocks and 3,349 reference entries. Every lab has 31 required H2 sections in exact order. All 397 Mermaid diagrams render with mermaid-cli 12.2.0. Structural validation 436/436 clean; `PROGRESS.md` shows 436/436.
+- Verified standards: NIST SP 800-86 (2006) and SP 800-101 Rev.1 (2014) are old but still final; present them as historical guidance. Volatility 3 uses layers, symbol tables and plugins such as `windows.pslist`, `windows.pstree`, `windows.hashdump`, `linux.pslist`, `linux.pstree`, `linux.bash`, `linux.malfind`, `mac.pslist`, `mac.ifconfig`. Do not assume Volatility 2 plugin names. Rekall and md5deep are historical tools.
+- Duplicate basename resolved: the memory note is `Memory-Acquisition-Workflow.md`, distinct from `Evidence-Collection/Memory-Acquisition.md`. `Journaling.md` was written centrally after a writer boundary skipped it.
+- Evidence integrity is a core rule: preserve originals, analyze verified working copies, record hashes, tools, versions, timezones and transfers. Separate observation, interpretation and assumption. A matching hash supports integrity but does not prove authenticity.
+- All commands and code are illustrative and `NOT_TESTED`. Log Analysis has several short notes and labs below the word target; recorded as DEFERRED.
+
 ### Network Security series structure
 
 - `03-Network-Security/` is a four-module theory series plus a practical lab module, written for a Computer Science undergraduate with basic networking and programming.
@@ -135,6 +145,8 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - 2026-11-25: `06-Operating-System-Security/` series completed. 344 notes across six theory modules and seven lab categories (59 labs), about 827,000 words. Structural validation 344/344 clean; all 336 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 344/344. Four broken wiki links and one duplicate basename were fixed locally. All validation was local; no external validation agents were used.
 - 2026-11-26: `07-Web-Security/` series completed. 470 notes across six theory modules and twelve lab categories (72 labs), about 1,383,000 words. Structural validation 470/470 clean; all 490 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 470/470. OWASP 2025 and API Top 10 2023 were verified from official sources. Four broken links and one duplicate lab basename were fixed locally. Validation was local; no external validation agents were used.
 - 2026-11-26: `08-Penetration-Testing/` series completed. 331 notes across ten modules, about 1,058,000 words, including seven ROE templates, nine reporting templates, 45 scenarios and 12 solution notes. Structural validation 331/331 clean; all 327 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 331/331. CVSS v4.0 and CISA KEV were verified from official sources. A wrong 2025 category name set, a duplicate basename, and 15 reference headings were fixed locally. Validation was local; no external validation agents were used.
+- 2026-11-27: `09-Digital-Forensics/` series completed. 436 notes across ten modules, about 1,492,000 words, including 60 labs and seven chain-of-custody templates. Structural validation 436/436 clean; all 397 Mermaid diagrams render with mermaid-cli 12.2.0; `PROGRESS.md` shows 436/436. NIST standards status and Volatility 3 plugin names were verified from official sources. A duplicate basename and a skipped `Journaling.md` note were fixed locally. Validation was local; no external validation agents were used.
+- 2026-11-27: `09-Digital-Forensics/` gap-filling pass. Added 16 new notes (BLAKE2/BLAKE3, Guymager, ewf-tools, AVML/DumpIt, Arkime, DoH/DoT, virtual disks, swap, NTFS Secure/Recycle Bin, NTFS data runs/reparse points, Time Machine, OSAC/INTERPOL, hash/timeline/metadata utilities, evidence classification) and upgraded all 60 labs from 26 to 31 H2 sections. No existing note was overwritten. Revalidation 436/436 clean, 397/397 diagrams.
 
 ---
 
@@ -155,3 +167,4 @@ Persistent, decision-oriented knowledge for the cybersecurity learning vault. De
 - Web Security notes contain no live command output; all examples are illustrative. Framework and browser behaviour changes often; check Django, Express, Node, argon2, ZAP and third-party cookie details on target systems.
 - Some Web Security notes carry a repeated review appendix added to reach the word floor. The technical sections are complete; the repetition is recorded as DEFERRED in that domain's `ISSUES.md`.
 - Penetration Testing notes contain no live command output; every example is `NOT_TESTED`. Version-specific tool flags, platform licensing and reference URLs need checking on target systems. Methodology notes fall below the word target; recorded as DEFERRED in that domain's `ISSUES.md`.
+- Digital Forensics notes contain no live command output and no dataset was executed. All examples are `NOT_TESTED`. Verify tool versions, dataset licenses and evidence-integrity procedures in a lab before case use. Several Log Analysis notes and labs fall below the word target; recorded as DEFERRED.
